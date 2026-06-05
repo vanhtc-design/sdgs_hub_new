@@ -1,0 +1,812 @@
+<!DOCTYPE html>
+<html lang="vi" data-theme="light">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HUB Sustainability - Cổng thông tin Xanh & Bền vững Đại học Ngân hàng</title>
+    
+    <!-- SEO Meta Tags -->
+    <meta name="description" content="Cổng thông tin chính thức về Phát triển Bền vững (SDGs), Tài chính Xanh và Quản trị Số tại Đại học Ngân hàng TP.HCM (HUB).">
+    <meta name="keywords" content="HUB, Đại học Ngân hàng, Phát triển bền vững, SDGs, Tài chính xanh, Eco campus">
+    <meta name="robots" content="index, follow">
+    <link rel="icon" type="image/png" href="assets/hub-logo.png">
+
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
+    
+    <!-- FontAwesome for Premium Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Custom Style Sheet -->
+    <link rel="stylesheet" href="css/style.css?v=13">
+</head>
+
+<body>
+
+    <!-- BACKGROUND GLOWING ORBS -->
+    <div class="orb-container">
+        <div class="glowing-orb orb-blue"></div>
+        <div class="glowing-orb orb-accent"></div>
+    </div>
+
+    <!-- PREMIUM HEADER & NAVIGATION BAR -->
+    <nav class="navbar navbar-expand-lg fixed-top">
+        <div class="container px-4">
+            <a class="navbar-brand" href="#home">
+                <img src="assets/hub-logo-shield.png" id="brand-logo" alt="HUB Shield Logo" onerror="this.src='assets/hub-logo-vertical-08.png'" style="height: 55px; max-height: 55px; width: auto; object-fit: contain;">
+                <div class="brand-text-container">
+                    <span class="brand-title">HUB <span class="text-gradient-red">SUSTAINABILITY</span></span>
+                    <span class="brand-sub">Green & Digital Hub</span>
+                </div>
+            </a>
+            <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon" style="filter: invert(1);"></span>
+            </button>
+            
+            <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+                <ul class="navbar-nav align-items-center me-4">
+                    <li class="nav-item">
+                        <a class="nav-link" href="about.html" data-i18n="nav_about_hub">Về HUB</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#mission" data-i18n="nav_strategy">Chiến Lược</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#impact-dashboard" data-i18n="nav_stats">Chỉ Số</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#sdg-goals" data-i18n="nav_goals">17 SDGs</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#news" data-i18n="nav_news">Tin Tức Xanh</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="about.html#campus-section" data-i18n="nav_vision">Khuôn Viên Xanh</a>
+                    </li>
+                </ul>
+                <div class="d-flex align-items-center gap-3">
+                    <!-- Language Switcher -->
+                    <button class="lang-switch" id="lang-switch-btn">EN</button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- MAIN BODY CONTENT -->
+    <main role="main">
+
+        <!-- HERO SECTION (VCB Digibank Style Interactive Greeting & Weather) -->
+        <section class="hero-section" id="home">
+            <div class="container px-4">
+                <div class="row align-items-center g-5">
+                    
+                    <!-- Hero Left Content -->
+                    <div class="col-lg-12">
+                        
+                        <!-- Interactive Time Greeting Card -->
+                        <div class="greeting-card animate-in">
+                            <div class="greeting-weather">
+                                <div id="weather-icon">
+                                    <i class="bi bi-sun-fill weather-icon"></i>
+                                </div>
+                                <div class="greeting-text">
+                                    <h4 id="greeting-title" data-i18n="greeting_morning">Chào buổi sáng!</h4>
+                                    <p class="mb-0" data-i18n="greeting_sub">Chào mừng bạn đến với Cổng thông tin Xanh & Bền vững HUB.</p>
+                                </div>
+                            </div>
+                            
+                            <!-- Premium Search Bar -->
+                            <div class="search-bar-priority">
+                                <i class="bi bi-search text-muted me-2"></i>
+                                <input type="text" id="hero-search-input" placeholder="Tìm tài chính xanh, SDGs, năng lượng sạch..." data-i18n-placeholder="search_placeholder">
+                                <button class="btn btn-premium px-4 py-2" type="button" id="hero-search-btn" data-i18n="search_btn">Tìm Kiếm</button>
+                            </div>
+                        </div>
+
+                        <!-- Brand Slogan & Intro -->
+                        <span class="hero-tag"><i class="fa-solid fa-seedling me-1"></i> <span data-i18n="hero_tag">ĐẠI HỌC NGÂN HÀNG TP.HCM - HUB</span></span>
+                        <h1 class="display-hero" data-i18n="hero_title">
+                            Kiến Tạo Tương Lai <span class="text-gradient-red">Xanh & Số</span>
+                        </h1>
+                        <p class="hero-subtitle" data-i18n="hero_sub">
+                            Tại HUB, chúng tôi tiên phong tích hợp tinh thần phát triển bền vững SDGs vào 100% chương trình đào tạo, lấy người học làm trung tâm để kiến tạo thế hệ Công dân Toàn cầu ưu tú.
+                        </p>
+                        
+                        <!-- Actions -->
+                        <div class="d-flex flex-wrap gap-3">
+                            <a href="#sdg-goals" class="btn-premium">
+                                <i class="bi bi-compass me-1"></i> <span data-i18n="hero_btn_explore">Khám phá 17 SDGs</span>
+                            </a>
+                            <a href="#" onclick="event.preventDefault(); triggerOfflineDownload(2025);" class="btn-premium-outline">
+                                <i class="bi bi-file-earmark-pdf me-1"></i> <span data-i18n="hero_btn_report">Báo Cáo Bền Vững</span> <i class="bi bi-box-arrow-up-right ms-1"></i>
+                            </a>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+            
+            <!-- FLOATING BANNER OVERLAPPING BOTTOM -->
+            <div class="hero-quick-tabs-container">
+                <div class="container px-5">
+                    <div class="hero-quick-tabs glass-card">
+                        <a href="#mission" class="quick-tab-item">
+                            <div class="quick-tab-icon"><i class="fa-solid fa-gem"></i></div>
+                            <span class="quick-tab-text" data-i18n="nav_strategy">Chiến lược</span>
+                        </a>
+                        <a href="#impact-dashboard" class="quick-tab-item">
+                            <div class="quick-tab-icon"><i class="fa-solid fa-chart-pie"></i></div>
+                            <span class="quick-tab-text" data-i18n="nav_stats">Chỉ số</span>
+                        </a>
+                        <a href="#sdg-goals" class="quick-tab-item">
+                            <div class="quick-tab-icon"><i class="fa-solid fa-leaf"></i></div>
+                            <span class="quick-tab-text" data-i18n="nav_goals">17 SDGs</span>
+                        </a>
+                        <a href="#news" class="quick-tab-item">
+                            <div class="quick-tab-icon"><i class="fa-solid fa-newspaper"></i></div>
+                            <span class="quick-tab-text" data-i18n="nav_news">Tin Tức</span>
+                        </a>
+                        <a href="about.html#campus-section" class="quick-tab-item">
+                            <div class="quick-tab-icon"><i class="fa-solid fa-building-columns"></i></div>
+                            <span class="quick-tab-text" data-i18n="nav_vision">Khuôn viên xanh</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 5 STRATEGIC PILLARS SECTION -->
+        <section id="mission" class="section-padding">
+            <div class="container px-4">
+                
+                <div class="row justify-content-center">
+                    <div class="col-12 text-center section-header">
+                        <span class="hero-tag" data-i18n="pillar_tag">5 TRỤ CỘT CHIẾN LƯỢC</span>
+                        <h2 class="section-title" data-i18n="pillar_title">Mô Hình Chiến Lược HUB Bền Vững</h2>
+                        <p class="text-muted mt-3" data-i18n="pillar_desc">Định hướng tích hợp tài chính xanh, quản trị số minh bạch và vận hành học đường xanh thân thiện với môi trường.</p>
+                    </div>
+                </div>
+                
+                <div class="row g-4">
+                    <!-- Pillar 1: Smart Governance -->
+                    <div class="col-lg-4 col-md-6">
+                        <div class="glass-card pillar-card">
+                            <div>
+                                <div class="d-flex justify-content-between align-items-start mb-4">
+                                    <div class="pillar-icon-wrapper mb-0">
+                                        <i class="fa-solid fa-shield-halved"></i>
+                                    </div>
+                                    <span class="badge sdg-badge badge-g">GOVERNANCE</span>
+                                </div>
+                                <h4 data-i18n="pillar_1_title">Quản Trị Thông Minh</h4>
+                                <p data-i18n="pillar_1_desc">Số hóa 100% quy trình hành chính (E-Office), tinh gọn bộ máy vận hành đại học minh bạch.</p>
+                            </div>
+                            <div class="pillar-metrics">
+                                <span class="small text-muted" data-i18n="pillar_1_metric">Hài lòng dịch vụ số</span>
+                                <span class="pillar-metric-value" data-i18n="pillar_1_val">98%</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Pillar 2: Green Finance Education -->
+                    <div class="col-lg-4 col-md-6">
+                        <div class="glass-card pillar-card">
+                            <div>
+                                <div class="d-flex justify-content-between align-items-start mb-4">
+                                    <div class="pillar-icon-wrapper mb-0">
+                                        <i class="fa-solid fa-graduation-cap"></i>
+                                    </div>
+                                    <span class="badge sdg-badge badge-e">ENVIRONMENT</span>
+                                </div>
+                                <h4 data-i18n="pillar_2_title">Đào Tạo Tài Chính Xanh</h4>
+                                <p data-i18n="pillar_2_desc">Tiên phong thiết kế và giảng dạy các chương trình đào tạo chuẩn SDGs, Tài chính - Ngân hàng xanh.</p>
+                            </div>
+                            <div class="pillar-metrics">
+                                <span class="small text-muted" data-i18n="pillar_2_metric">Tích hợp SDGs</span>
+                                <span class="pillar-metric-value" data-i18n="pillar_2_val">100%</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Pillar 3: Impact Research -->
+                    <div class="col-lg-4 col-md-6">
+                        <div class="glass-card pillar-card">
+                            <div>
+                                <div class="d-flex justify-content-between align-items-start mb-4">
+                                    <div class="pillar-icon-wrapper mb-0">
+                                        <i class="fa-solid fa-flask"></i>
+                                    </div>
+                                    <span class="badge sdg-badge badge-s">SOCIAL</span>
+                                </div>
+                                <h4 data-i18n="pillar_3_title">Nghiên Cứu Tác Động</h4>
+                                <p data-i18n="pillar_3_desc">Tập trung nghiên cứu liên ngành giải quyết các thách thức xã hội, kinh tế tuần hoàn và công nghệ tài chính.</p>
+                            </div>
+                            <div class="pillar-metrics">
+                                <span class="small text-muted" data-i18n="pillar_3_metric">ISI/SCOPUS/năm</span>
+                                <span class="pillar-metric-value" data-i18n="pillar_3_val">250+</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Pillar 4: Eco-Smart Campus -->
+                    <div class="col-lg-4 col-md-6">
+                        <div class="glass-card pillar-card">
+                            <div>
+                                <div class="d-flex justify-content-between align-items-start mb-4">
+                                    <div class="pillar-icon-wrapper mb-0">
+                                        <i class="fa-solid fa-solar-panel"></i>
+                                    </div>
+                                    <span class="badge sdg-badge badge-e">ENVIRONMENT</span>
+                                </div>
+                                <h4 data-i18n="pillar_4_title">Eco-Smart Campus</h4>
+                                <p data-i18n="pillar_4_desc">Khuôn viên xanh, thông minh rộng 11ha. Áp dụng năng lượng mặt trời và giảm thiểu rác thải nhựa.</p>
+                            </div>
+                            <div class="pillar-metrics">
+                                <span class="small text-muted" data-i18n="pillar_4_metric">Mảng xanh bao phủ</span>
+                                <span class="pillar-metric-value" data-i18n="pillar_4_val">11ha</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Pillar 5: Community Service -->
+                    <div class="col-lg-4 col-md-6">
+                        <div class="glass-card pillar-card">
+                            <div>
+                                <div class="d-flex justify-content-between align-items-start mb-4">
+                                    <div class="pillar-icon-wrapper mb-0">
+                                        <i class="fa-solid fa-hand-holding-heart"></i>
+                                    </div>
+                                    <span class="badge sdg-badge badge-s">SOCIAL</span>
+                                </div>
+                                <h4 data-i18n="pillar_5_title">Phụng Sự Cộng Đồng</h4>
+                                <p data-i18n="pillar_5_desc">Phổ cập kỹ năng tài chính cơ bản, hỗ trợ sinh viên yếu thế và phát động các chiến dịch xanh.</p>
+                            </div>
+                            <div class="pillar-metrics">
+                                <span class="small text-muted" data-i18n="pillar_5_metric">Dự án xã hội</span>
+                                <span class="pillar-metric-value" data-i18n="pillar_5_val">50+</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Special Card Action -->
+                    <div class="col-lg-4 col-md-6">
+                        <div class="glass-card pillar-card pillar-card-special">
+                            <div>
+                                <h3 data-i18n="pillar_special_title">Hành Động Ngay!</h3>
+                                <p class="text-white-50 mt-2" data-i18n="pillar_special_desc">Đồng hành cùng HUB trong hành trình kiến tạo thế giới xanh và nâng cao ý thức xã hội.</p>
+                            </div>
+                            <a href="#sdg-goals" class="text-white fw-bold d-flex align-items-center gap-2 text-decoration-none mt-4">
+                                <span data-i18n="pillar_special_action">Xem hành động của HUB</span> <i class="bi bi-arrow-right fs-5"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- IMPACT DASHBOARD (STATS & ANIMATED CHARTS) -->
+        <section id="impact-dashboard" class="section-padding dashboard-section">
+            <div class="container px-4">
+                
+                <div class="row g-4 align-items-center mb-5">
+                    <div class="col-lg-6">
+                        <span class="hero-tag" data-i18n="stats_tag">CHỈ SỐ TÁC ĐỘNG</span>
+                        <h2 class="section-title" data-i18n="stats_title">Minh Chứng Số Cho Sự Phát Triển Bền Vững</h2>
+                    </div>
+                    <div class="col-lg-6">
+                        <p class="text-muted mb-0" data-i18n="stats_desc">Các dữ liệu thời gian thực chứng minh sự bứt phá của HUB trong xếp hạng quốc tế và các hoạt động bảo vệ môi trường.</p>
+                    </div>
+                </div>
+                
+                <!-- Counter Numbers Rows -->
+                <div class="row g-4 mb-5">
+                    <!-- Stat 1 -->
+                    <div class="col-xl-3 col-md-6">
+                        <div class="glass-card counter-card">
+                            <div class="counter-number text-gradient-red" data-target="600">0</div>
+                            <div class="counter-label" data-i18n="stats_card_1">Xếp hạng (THE Impact)</div>
+                            <div class="progress-indicator">
+                                <div class="progress-bar-fill" data-width="85%"></div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Stat 2 -->
+                    <div class="col-xl-3 col-md-6">
+                        <div class="glass-card counter-card">
+                            <div class="counter-number text-gradient-red" data-target="15000">0</div>
+                            <div class="counter-label" data-i18n="stats_card_2">Công Dân Toàn Cầu</div>
+                            <div class="progress-indicator">
+                                <div class="progress-bar-fill" data-width="95%"></div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Stat 3 -->
+                    <div class="col-xl-3 col-md-6">
+                        <div class="glass-card counter-card">
+                            <div class="counter-number text-gradient-red" data-target="100">0</div>
+                            <div class="counter-label" data-i18n="stats_card_3">Eco-Smart Campus</div>
+                            <div class="progress-indicator">
+                                <div class="progress-bar-fill" data-width="100%"></div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Stat 4 -->
+                    <div class="col-xl-3 col-md-6">
+                        <div class="glass-card counter-card">
+                            <div class="counter-number text-gradient-red" data-target="50">0</div>
+                            <div class="counter-label" data-i18n="stats_card_4">Dự Án Cộng Đồng</div>
+                            <div class="progress-indicator">
+                                <div class="progress-bar-fill" data-width="75%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Charts visualization -->
+                <div class="row g-4">
+                    <!-- Faculty SDGs integration levels -->
+                    <div class="col-lg-6">
+                        <div class="glass-card chart-box">
+                            <div class="chart-header">
+                                <div>
+                                    <span class="chart-title-sub" data-i18n="pillar_2_metric">Tích hợp SDGs</span>
+                                    <h4 class="mb-0 fs-5 mt-1" data-i18n="chart_radar_title">Mức Độ Tích Hợp SDGs Trong Đào Tạo</h4>
+                                </div>
+                                <i class="fa-solid fa-graduation-cap text-muted fs-4"></i>
+                            </div>
+                            <p class="text-muted small" data-i18n="chart_radar_desc">Tỷ lệ lồng ghép các mục tiêu phát triển bền vững (SDGs) theo các chương trình đào tạo.</p>
+                            <div class="chart-container">
+                                <canvas id="chart-radar"></canvas>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Energy Generation and emission reduction stats -->
+                    <div class="col-lg-6">
+                        <div class="glass-card chart-box">
+                            <div class="chart-header">
+                                <div>
+                                    <span class="chart-title-sub" data-i18n="pillar_4_metric">Mảng xanh bao phủ</span>
+                                    <h4 class="mb-0 fs-5 mt-1" data-i18n="chart_bar_title">Sản Lượng Điện Sạch & Cắt Giảm CO2</h4>
+                                </div>
+                                <i class="fa-solid fa-leaf text-muted fs-4"></i>
+                            </div>
+                            <p class="text-muted small" data-i18n="chart_bar_desc">Thống kê lượng điện năng lượng mặt trời áp mái tự sản xuất qua các năm (MWh/năm).</p>
+                            <div class="chart-container">
+                                <canvas id="chart-bar"></canvas>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- SDG REPORTS CABINET SECTION (Vietcombank Style) -->
+        <section id="sdg-reports" class="section-padding reports-section">
+            <div class="container px-4">
+                
+                <div class="row justify-content-center text-center">
+                    <div class="col-12 section-header">
+                        <span class="hero-tag" data-i18n="reports_tag">TÀI LIỆU & PHÁT HÀNH</span>
+                        <h2 class="section-title" data-i18n="reports_title">Báo Cáo Phát Triển Bền Vững (SDGs)</h2>
+                        <p class="text-muted mt-3" data-i18n="reports_desc">Tải xuống các báo cáo thường niên chính thức của HUB về tích hợp SDGs, cam kết Net Zero và tài chính học đường xanh.</p>
+                    </div>
+                </div>
+                
+                <div class="row g-4">
+                    <!-- Report 1: 2025 -->
+                    <div class="col-lg-4 col-md-6">
+                        <div class="glass-card report-card">
+                            <div class="report-cover-box">
+                                <div class="report-cover-header">
+                                    <img src="assets/hub-logo.png" class="report-cover-logo" alt="HUB Logo" onerror="this.src='https://raw.githubusercontent.com/UNStats/SDGs-Images/master/sdg-17.png'">
+                                    <span class="report-cover-tag" data-i18n="rep_annual">ANNUAL</span>
+                                </div>
+                                <span class="report-cover-year">2025</span>
+                                <div class="report-cover-footer">
+                                    <h4 data-i18n="rep_2025_title">Báo Cáo Bền Vững 2025</h4>
+                                    <span data-i18n="rep_2025_theme">Chủ đề: Đại học Số & Xanh hóa</span>
+                                </div>
+                            </div>
+                            <div>
+                                <div class="report-meta-info">
+                                    <span><i class="bi bi-file-earmark-pdf-fill"></i> PDF</span>
+                                    <span><i class="bi bi-file-text"></i> <span data-i18n="rep_2025_pages">124 Trang</span></span>
+                                    <span><i class="bi bi-globe"></i> GRI Reference</span>
+                                </div>
+                                <p class="report-desc-text" data-i18n="rep_2025_desc">Báo cáo toàn diện về hành trình chuyển đổi kép Smart & Green Campus tại HUB, lắp đặt 150kWp điện sạch áp mái Thủ Đức và số hóa 100% E-Office.</p>
+                            </div>
+                            <div class="report-actions">
+                                <a href="#" onclick="event.preventDefault(); triggerOfflineDownload(2025);" class="btn-download-report">
+                                    <i class="bi bi-download"></i> <span data-i18n="btn_download">Tải Báo Cáo</span>
+                                </a>
+                                <div class="report-langs">
+                                    <span class="lang-badge active">VI</span>
+                                    <span class="lang-badge">EN</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Report 2: 2024 -->
+                    <div class="col-lg-4 col-md-6">
+                        <div class="glass-card report-card">
+                            <div class="report-cover-box">
+                                <div class="report-cover-header">
+                                    <img src="assets/hub-logo.png" class="report-cover-logo" alt="HUB Logo" onerror="this.src='https://raw.githubusercontent.com/UNStats/SDGs-Images/master/sdg-17.png'">
+                                    <span class="report-cover-tag" data-i18n="rep_annual">ANNUAL</span>
+                                </div>
+                                <span class="report-cover-year">2024</span>
+                                <div class="report-cover-footer">
+                                    <h4 data-i18n="rep_2024_title">Báo Cáo Bền Vững 2024</h4>
+                                    <span data-i18n="rep_2024_theme">Chủ đề: Tích Hợp Giáo Dục SDGs</span>
+                                </div>
+                            </div>
+                            <div>
+                                <div class="report-meta-info">
+                                    <span><i class="bi bi-file-earmark-pdf-fill"></i> PDF</span>
+                                    <span><i class="bi bi-file-text"></i> <span data-i18n="rep_2024_pages">98 Trang</span></span>
+                                    <span><i class="bi bi-globe"></i> GRI Reference</span>
+                                </div>
+                                <p class="report-desc-text" data-i18n="rep_2024_desc">Chi tiết lộ trình lồng ghép tinh thần tài chính xanh và các mục tiêu phát triển bền vững SDGs vào 100% giáo trình khối ngành Kinh tế và Tài chính.</p>
+                            </div>
+                            <div class="report-actions">
+                                <a href="#" onclick="event.preventDefault(); triggerOfflineDownload(2024);" class="btn-download-report">
+                                    <i class="bi bi-download"></i> <span data-i18n="btn_download">Tải Báo Cáo</span>
+                                </a>
+                                <div class="report-langs">
+                                    <span class="lang-badge active">VI</span>
+                                    <span class="lang-badge">EN</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Report 3: 2023 -->
+                    <div class="col-lg-4 col-md-6">
+                        <div class="glass-card report-card">
+                            <div class="report-cover-box">
+                                <div class="report-cover-header">
+                                    <img src="assets/hub-logo.png" class="report-cover-logo" alt="HUB Logo" onerror="this.src='https://raw.githubusercontent.com/UNStats/SDGs-Images/master/sdg-17.png'">
+                                    <span class="report-cover-tag" data-i18n="rep_annual">ANNUAL</span>
+                                </div>
+                                <span class="report-cover-year">2023</span>
+                                <div class="report-cover-footer">
+                                    <h4 data-i18n="rep_2023_title">Báo Cáo Bền Vững 2023</h4>
+                                    <span data-i18n="rep_2023_theme">Chủ đề: Sáng Kiến Xanh Học Đường</span>
+                                </div>
+                            </div>
+                            <div>
+                                <div class="report-meta-info">
+                                    <span><i class="bi bi-file-earmark-pdf-fill"></i> PDF</span>
+                                    <span><i class="bi bi-file-text"></i> <span data-i18n="rep_2023_pages">86 Trang</span></span>
+                                    <span><i class="bi bi-globe"></i> GRI Reference</span>
+                                </div>
+                                <p class="report-desc-text" data-i18n="rep_2023_desc">Tài liệu nền tảng đánh giá hiện trạng rác thải rắn học đường, khởi động canteen không nhựa dùng một lần và thành lập trạm tư vấn tâm lý học đường.</p>
+                            </div>
+                            <div class="report-actions">
+                                <a href="#" onclick="event.preventDefault(); triggerOfflineDownload(2023);" class="btn-download-report">
+                                    <i class="bi bi-download"></i> <span data-i18n="btn_download">Tải Báo Cáo</span>
+                                </a>
+                                <div class="report-langs">
+                                    <span class="lang-badge active">VI</span>
+                                    <span class="lang-badge">EN</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- APPLIED FRAMEWORKS & STANDARDS SECTION (Vietcombank Compliance Style) -->
+        <section id="frameworks" class="section-padding">
+            <div class="container px-4">
+                
+                <div class="row justify-content-center text-center">
+                    <div class="col-12 section-header">
+                        <span class="hero-tag" data-i18n="frame_tag">CHUẨN MỰC QUỐC TẾ</span>
+                        <h2 class="section-title" data-i18n="frame_title">Khung Nguyên Tắc & Chuẩn Mực Áp Dụng</h2>
+                        <p class="text-muted mt-3" data-i18n="frame_desc">HUB cam kết chuẩn hóa và áp dụng các thông lệ quản trị đại học, đo lường tác động xã hội và môi trường theo các bộ tiêu chuẩn uy tín nhất toàn cầu.</p>
+                    </div>
+                </div>
+                
+                <div class="row g-4">
+                    <!-- Framework 1: GRI -->
+                    <div class="col-lg-4">
+                        <div class="glass-card framework-card animate-in">
+                            <div class="framework-logo-box">
+                                <i class="fa-solid fa-square-poll-vertical"></i>
+                            </div>
+                            <h4 data-i18n="frame_1_title">Bộ Tiêu Chuẩn GRI</h4>
+                            <div class="framework-fullname" data-i18n="frame_1_sub">Global Reporting Initiative</div>
+                            <p data-i18n="frame_1_desc">Khung báo cáo thông dụng nhất toàn cầu để công bố thông tin minh bạch về hiệu suất kinh tế, môi trường và phát triển cộng đồng học đường của HUB.</p>
+                        </div>
+                    </div>
+
+                    <!-- Framework 2: UN SDGs -->
+                    <div class="col-lg-4">
+                        <div class="glass-card framework-card animate-in">
+                            <div class="framework-logo-box">
+                                <i class="fa-solid fa-leaf"></i>
+                            </div>
+                            <h4 data-i18n="frame_2_title">17 Mục Tiêu UN SDGs</h4>
+                            <div class="framework-fullname" data-i18n="frame_2_sub">United Nations Sustainable Goals</div>
+                            <p data-i18n="frame_2_desc">Chương trình hành động toàn cầu hướng tới năm 2030, được HUB tích hợp hoàn chỉnh vào 4 trụ cột: Nghiên cứu, Giảng dạy, Quản trị và Phục vụ cộng đồng.</p>
+                        </div>
+                    </div>
+
+                    <!-- Framework 3: TCFD -->
+                    <div class="col-lg-4">
+                        <div class="glass-card framework-card animate-in">
+                            <div class="framework-logo-box">
+                                <i class="fa-solid fa-cloud-sun"></i>
+                            </div>
+                            <h4 data-i18n="frame_3_title">Khung TCFD</h4>
+                            <div class="framework-fullname" data-i18n="frame_3_sub">Climate-Related Disclosures</div>
+                            <p data-i18n="frame_3_desc">Tổ chức quản lý các rủi ro và cơ hội liên quan đến biến đổi khí hậu học đường, thúc đẩy hành động thực chất cắt giảm Carbon và chuyển đổi số xanh.</p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- 17 SDGs INTERACTIVE GRIDS SECTION -->
+        <section id="sdg-goals" class="section-padding">
+            <div class="container px-4">
+                
+                <div class="row justify-content-center text-center">
+                    <div class="col-12 section-header">
+                        <span class="hero-tag" data-i18n="goals_tag">UN AGENDA 2030</span>
+                        <h2 class="section-title" data-i18n="goals_title">Chương Trình Hành Động 17 SDGs Tại HUB</h2>
+                        <p class="text-muted mt-3" data-i18n="goals_desc">Chọn một mục tiêu phát triển bền vững dưới đây để xem trực quan các báo cáo khoa học, chương trình học và dự án thực tế của chúng tôi.</p>
+                    </div>
+                </div>
+
+                <!-- 17 SDGs Buttons Grid -->
+                <div class="sdg-grid-layout" id="sdg-grid">
+                    <!-- Dynamic rendering from main.js -->
+                </div>
+
+                <!-- Selected Cabinet Display details -->
+                <div class="glass-card sdg-cabinet" id="sdg-cabinet">
+                    <div class="sdg-cabinet-header">
+                        <img class="sdg-cabinet-icon" id="cabinet-icon" src="assets/sdg-1.png" alt="SDG Icon">
+                        <div class="sdg-cabinet-header-text">
+                            <h3 id="cabinet-title">XÓA NGHÈO DƯỚI MỌI HÌNH THỨC</h3>
+                            <p id="cabinet-desc">HUB cam kết hỗ trợ tài chính tốt nhất cho sinh viên khó khăn và thúc đẩy phổ cập tài chính toàn diện.</p>
+                        </div>
+                    </div>
+
+                    <!-- Inner Cabinet tabs filters -->
+                    <div class="sdg-tab-nav">
+                        <button class="sdg-tab-btn active" data-tab="Nghiên cứu"><i class="bi bi-journal-text"></i> Nghiên Cứu</button>
+                        <button class="sdg-tab-btn" data-tab="Giảng dạy"><i class="bi bi-book"></i> Giảng Dạy</button>
+                        <button class="sdg-tab-btn" data-tab="Quản trị"><i class="bi bi-sliders"></i> Quản Trị</button>
+                        <button class="sdg-tab-btn" data-tab="Cộng đồng"><i class="bi bi-globe"></i> Cộng Đồng</button>
+                    </div>
+
+                    <!-- Dynamic Evidence list container -->
+                    <div class="evidence-wrapper" id="cabinet-evidence-container">
+                        <!-- Loaded dynamically -->
+                    </div>
+
+                    <!-- Actions -->
+                    <div class="mt-4 d-flex justify-content-between align-items-center flex-wrap gap-3">
+                        <a href="#" id="cabinet-evidence-link" class="btn-premium-outline px-4 py-2" style="border: 2px solid var(--primary-sdg-color); color: var(--primary-sdg-color) !important; font-size: 0.85rem; font-weight: 700; border-radius: 50px; text-decoration: none; display: inline-flex; align-items: center; gap: 8px; transition: all 0.3s ease;">
+                            <i class="bi bi-file-earmark-pdf-fill"></i> <span data-i18n="cabinet_view_evidence">Xem tài liệu minh chứng</span>
+                        </a>
+                        <a href="goal.html?id=1" id="cabinet-detail-link" class="btn-premium">
+                            <span class="link-text-btn" data-i18n="cabinet_view_details">Xem chi tiết mục tiêu</span> <i class="bi bi-arrow-right"></i>
+                        </a>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- INITIATIVES TIMELINE SECTION -->
+        <section id="news" class="section-padding timeline-section">
+            <div class="container px-4">
+                
+                <div class="row align-items-end mb-5">
+                    <div class="col-lg-6">
+                        <span class="hero-tag" data-i18n="timeline_tag">TIN TỨC HOẠT ĐỘNG</span>
+                        <h2 class="section-title" data-i18n="timeline_title">Sáng Kiến Xanh Đang Diễn Ra</h2>
+                    </div>
+                    
+                    <!-- Horizontal Timeline Year Selector -->
+                    <div class="col-lg-6">
+                        <div class="timeline-outer">
+                            <div class="timeline-line"></div>
+                            <div class="timeline-steps">
+                                <div class="timeline-step" data-year="2023">
+                                    <div class="timeline-dot"></div>
+                                    <div class="timeline-year">2023</div>
+                                </div>
+                                <div class="timeline-step" data-year="2024">
+                                    <div class="timeline-dot"></div>
+                                    <div class="timeline-year">2024</div>
+                                </div>
+                                <div class="timeline-step" data-year="2025">
+                                    <div class="timeline-dot"></div>
+                                    <div class="timeline-year">2025</div>
+                                </div>
+                                <div class="timeline-step active" data-year="2026">
+                                    <div class="timeline-dot"></div>
+                                    <div class="timeline-year">2026</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- News responsive layout -->
+                <div class="row" id="news-grid">
+                    <!-- Rendered dynamically -->
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+    <!-- FLOATING INTERACTIVE MASCOT ASSISTANT (HUBI CHATBOT) -->
+    <div class="chatbot-widget">
+        <!-- Trigger Mascot circle -->
+        <button class="chatbot-mascot animate-in" id="mascotBtn" title="Trợ lý xanh HUBI">
+            <div class="chatbot-pulse"></div>
+            <img src="assets/hubi_mascot.png" alt="Hubi mascot" onerror="this.src='https://api.dicebear.com/7.x/bottts/svg?seed=Hubi'">
+        </button>
+
+        <!-- Chat dialog window -->
+        <div class="glass-card chatbot-window" id="chatbotWindow">
+            <!-- Header -->
+            <div class="chatbot-header">
+                <div class="chatbot-header-info">
+                    <img src="assets/hubi_mascot.png" alt="Hubi" onerror="this.src='https://api.dicebear.com/7.x/bottts/svg?seed=Hubi'">
+                    <div>
+                        <h4 data-i18n="hubi_greeting">HUBI Xin Chào!</h4>
+                        <div style="font-size: 0.65rem; color: hsl(var(--brand-accent)); display: flex; align-items: center; gap: 6px; margin-top: 2px;">
+                            <i class="bi bi-circle-fill text-success" style="font-size: 6px;"></i>
+                            <span data-i18n="hubi_sub" style="display: inline !important;">Trợ lý xanh trực tuyến</span>
+                        </div>
+                    </div>
+                </div>
+                <button class="nav-action-btn bg-transparent border-0 text-white" id="chatbotClose" title="Đóng">
+                    <i class="bi bi-x-lg"></i>
+                </button>
+            </div>
+            
+            <!-- Conversation Body -->
+            <div class="chatbot-body" id="chatBody">
+                <!-- Message Bubbles will render dynamically -->
+            </div>
+            
+            <!-- Footer input -->
+            <div class="chatbot-footer">
+                <input type="text" class="chatbot-input" id="chatInput" placeholder="Nhập câu hỏi của bạn..." data-i18n-placeholder="chatbot_placeholder">
+                <button class="chatbot-send-btn" id="chatSendBtn" title="Gửi">
+                    <i class="bi bi-send-fill"></i>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- EXQUISITE FOOTER SECTION -->
+    <footer id="footer">
+        <div class="container px-4">
+            <div class="row g-5">
+                <!-- Brand information -->
+                <div class="col-lg-4">
+                    <div class="d-flex align-items-center gap-3 mb-4">
+                        <img src="assets/hub-logo-shield.png" alt="HUB Logo" onerror="this.src='assets/hub-logo-vertical-08.png'" style="height: 65px; max-height: 65px; width: auto; object-fit: contain;">
+                        <h5 class="mb-0 fs-6 footer-brand-text" data-i18n="footer_brand" style="line-height: 1.3;">TRƯỜNG ĐẠI HỌC NGÂN HÀNG<br>THÀNH PHỐ HỒ CHÍ MINH</h5>
+                    </div>
+                    <p class="small mb-2" data-i18n="footer_hq"><i class="bi bi-geo-alt-fill me-2" style="color: hsl(var(--brand-accent));"></i> Trụ sở chính: 36 Tôn Thất Đạm, Q.1, TP.HCM</p>
+                    <p class="small mb-2" data-i18n="footer_campus1"><i class="bi bi-geo-alt me-2" style="color: hsl(var(--brand-accent));"></i> Hàm Nghi: 39 Hàm Nghi, Q.1, TP.HCM</p>
+                    <p class="small mb-2" data-i18n="footer_campus2"><i class="bi bi-geo-alt me-2" style="color: hsl(var(--brand-accent));"></i> Thủ Đức: 56 Hoàng Diệu 2, TP. Thủ Đức</p>
+                    <p class="small mb-0 mt-3"><i class="bi bi-envelope me-2"></i> dhnhtphcm@hub.edu.vn | (028) 38 291 901</p>
+                </div>
+
+                <!-- Links category 1 -->
+                <div class="col-md-3 col-lg-2">
+                    <h5 class="footer-heading" data-i18n="footer_learners">NGƯỜI HỌC</h5>
+                    <ul class="footer-links-list">
+                        <li><a href="https://online.hub.edu.vn" target="_blank" class="footer-link" data-i18n="footer_portal">Cổng thông tin đào tạo</a></li>
+                        <li><a href="#" class="footer-link" data-i18n="footer_estudent">E-Student Services</a></li>
+                        <li><a href="#" class="footer-link" data-i18n="footer_library">Thư viện số HUB</a></li>
+                    </ul>
+                </div>
+
+                <!-- Links category 2 -->
+                <div class="col-md-3 col-lg-3">
+                    <h5 class="footer-heading" data-i18n="footer_staff">CBNV & CỰU SV</h5>
+                    <ul class="footer-links-list">
+                        <li><a href="#" class="footer-link" data-i18n="footer_eoffice">Hệ thống E-Office</a></li>
+                        <li><a href="#" class="footer-link" data-i18n="footer_hrm">Hệ thống HRM</a></li>
+                        <li><a href="#" class="footer-link" data-i18n="footer_alumni">HUB Alumni Network</a></li>
+                    </ul>
+                </div>
+
+                <!-- Social and connections -->
+                <div class="col-md-6 col-lg-3">
+                    <h5 class="footer-heading" data-i18n="footer_connect">KẾT NỐI</h5>
+                    <div class="footer-social-icons">
+                        <a href="#" class="footer-social-btn"><i class="fa-brands fa-facebook-f"></i></a>
+                        <a href="#" class="footer-social-btn"><i class="fa-brands fa-youtube"></i></a>
+                        <a href="#" class="footer-social-btn"><i class="fa-brands fa-linkedin-in"></i></a>
+                    </div>
+                    <div class="mt-4">
+                        <span class="small footer-subtext">Designed for Sustainability © 2026 HUB</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Bottom credit -->
+            <div class="footer-bottom">
+                <p class="mb-0">Designed by ©vanhtc@hub.edu.vn | Redesigned Premium Edition 2026</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- INITIATIVE DETAILS MODAL -->
+    <div class="evidence-modal-backdrop" id="newsModal">
+        <div class="news-details-window animate-in">
+            <!-- Hero Banner Header -->
+            <div class="news-modal-hero">
+                <!-- Full-size background image -->
+                <img id="news-modal-img" src="" alt="Banner">
+                
+                <!-- Dark Gradient Overlay -->
+                <div style="position: absolute; inset: 0; background: linear-gradient(to bottom, rgba(3, 8, 18, 0.1) 0%, rgba(3, 8, 18, 0.85) 100%); z-index: 1;"></div>
+                
+                <!-- Floating Close Button -->
+                <button class="news-modal-close-btn" id="closeNewsModal" title="Đóng">
+                    <i class="bi bi-x-lg"></i>
+                </button>
+                
+                <!-- Overlaid Content (Badge & Title) -->
+                <div style="position: absolute; bottom: 0; left: 0; right: 0; padding: 2rem; z-index: 2; color: #fff;">
+                    <span class="news-tag-badge" id="news-modal-badge" style="background: rgba(34, 197, 94, 0.25); border: 1.5px solid #22c55e; color: #22c55e; padding: 6px 16px; border-radius: 30px; font-weight: 800; font-size: 0.72rem; letter-spacing: 0.05em; display: inline-block; margin-bottom: 12px; text-transform: uppercase; box-shadow: 0 0 15px rgba(34, 197, 94, 0.3);"></span>
+                    <h3 id="news-modal-title" style="margin: 0; font-family: var(--font-heading); font-weight: 900; font-size: 1.65rem; line-height: 1.35; text-shadow: 0 2px 10px rgba(0,0,0,0.5); color: #ffffff !important;"></h3>
+                </div>
+            </div>
+            
+            <!-- Modal Body Content -->
+            <div class="news-modal-body">
+                <!-- Meta stats row -->
+                <div class="mb-4 pb-3" style="border-bottom: 1px solid var(--border-color); display: flex; flex-wrap: wrap; gap: 1.5rem; font-family: var(--font-body); font-weight: 600; font-size: 0.82rem; color: var(--text-muted);">
+                    <span style="display: inline-flex; align-items: center; gap: 6px;"><i class="bi bi-calendar-event text-success" style="font-size: 0.95rem;"></i> <span id="news-modal-date" style="color: var(--text-body);"></span></span>
+                    <span style="display: inline-flex; align-items: center; gap: 6px;"><i class="bi bi-clock text-success" style="font-size: 0.95rem;"></i> <span id="news-modal-read" style="color: var(--text-body);"></span></span>
+                    <span style="display: inline-flex; align-items: center; gap: 6px;"><i class="bi bi-eye text-success" style="font-size: 0.95rem;"></i> <span id="news-modal-views" style="color: var(--text-body);"></span> <span data-i18n="views_label" style="color: var(--text-muted); font-weight: normal;">lượt xem</span></span>
+                </div>
+                
+                <!-- Text contents -->
+                <div class="news-modal-content-text" id="news-modal-content">
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- CORE DEPENDENCIES (CDNs) -->
+    <!-- Bootstrap JS Bundle -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    
+    <!-- Chart.js Local Library for offline visualizations -->
+    <script src="js/chart.min.js"></script>
+
+    <!-- PROJECT FRONT-END SCRIPTS -->
+    <script src="js/data.js"></script>
+    <script src="js/main.js?v=6"></script>
+</body>
+
+</html>

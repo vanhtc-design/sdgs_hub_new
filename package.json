@@ -1,0 +1,18 @@
+{
+  "name": "sdg-hub-redesign",
+  "version": "1.0.0",
+  "description": "Redesigned Sustainable Development Goals (SDG) Hub for Banking University of Ho Chi Minh City (HUB)",
+  "main": "index.html",
+  "scripts": {
+    "dev": "npx -y lite-server"
+  },
+  "keywords": [
+    "sdg",
+    "hub",
+    "sustainability",
+    "glassmorphism",
+    "buh"
+  ],
+  "author": "Antigravity Pair Programming",
+  "license": "MIT"
+}

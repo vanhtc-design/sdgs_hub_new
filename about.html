@@ -1,0 +1,880 @@
+<!DOCTYPE html>
+<html lang="vi" data-theme="light">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title data-i18n="about_title_seo">Về HUB - Đại học Ngân hàng TP.HCM | Green & Digital Hub</title>
+    
+    <!-- SEO Meta Tags -->
+    <meta name="description" content="Khám phá lịch sử phát triển, ban lãnh đạo, sứ mệnh tầm nhìn và chiến lược phát triển bền vững đa ngành thông minh 2030 của Đại học Ngân hàng TP.HCM.">
+    <meta name="keywords" content="HUB, Về HUB, Giới thiệu HUB, Đại học Ngân hàng, Sứ mệnh tầm nhìn, Ban lãnh đạo HUB, Lịch sử HUB">
+    <meta name="robots" content="index, follow">
+    <link rel="icon" type="image/png" href="assets/hub-logo.png">
+
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
+    
+    <!-- FontAwesome for Premium Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Custom Style Sheet -->
+    <link rel="stylesheet" href="css/style.css?v=13">
+</head>
+
+<body>
+
+    <!-- BACKGROUND GLOWING ORBS -->
+    <div class="orb-container">
+        <div class="glowing-orb orb-blue"></div>
+        <div class="glowing-orb orb-accent"></div>
+    </div>
+
+    <!-- PREMIUM HEADER & NAVIGATION BAR -->
+    <nav class="navbar navbar-expand-lg fixed-top">
+        <div class="container px-4">
+            <a class="navbar-brand" href="index.html">
+                <img src="assets/hub-logo-shield.png" id="brand-logo" alt="HUB Shield Logo" onerror="this.src='assets/hub-logo-vertical-08.png'" style="height: 55px; max-height: 55px; width: auto; object-fit: contain;">
+                <div class="brand-text-container">
+                    <span class="brand-title">HUB <span class="text-gradient-red">SUSTAINABILITY</span></span>
+                    <span class="brand-sub">Green & Digital Hub</span>
+                </div>
+            </a>
+            
+            <div class="d-flex align-items-center gap-3 ms-auto">
+                <!-- Back to Home Link -->
+                <a href="index.html" class="btn-premium-outline px-3 py-2 d-none d-md-inline-flex" style="font-size: 0.75rem; font-weight: 700; border-radius: 30px;">
+                    <i class="bi bi-arrow-left"></i> <span data-i18n="back_to_home">Quay Lại Trang Chủ</span>
+                </a>
+                <!-- Language Switcher -->
+                <button class="lang-switch" id="lang-switch-btn">EN</button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- MAIN BODY CONTENT -->
+    <main role="main">
+
+        <!-- SUBPAGE HERO BANNER -->
+        <section class="goal-hero-section" id="about-hero">
+            <div class="goal-hero-mask" style="background: linear-gradient(135deg, rgba(3, 8, 18, 0.96) 0%, rgba(23, 55, 110, 0.8) 50%, rgba(3, 8, 18, 0.96) 100%);"></div>
+            <div class="container px-4">
+                <div class="row align-items-center g-5">
+                    <div class="col-lg-8">
+                        <div class="goal-hero-tag animate-in">
+                            <i class="fa-solid fa-graduation-cap"></i>
+                            <span data-i18n="about_hero_tag">VỀ CHÚNG TÔI</span>
+                        </div>
+                        <h1 class="goal-hero-title animate-in" data-i18n="about_hero_title">
+                            Đại Học Ngân Hàng TP.HCM
+                        </h1>
+                        <div class="goal-hero-desc animate-in" style="border-left-color: #9b1b22; font-size: 1.15rem;" data-i18n="about_hero_desc">
+                            "Nâng tầm tài năng tỏa sáng" - HUB kiến tạo hệ sinh thái giáo dục toàn diện giúp người học khám phá nâng tầm tài năng riêng có của mình, phát triển đa lĩnh vực thông minh hướng tới trường học đạt chuẩn quốc tế.
+                        </div>
+                    </div>
+                    <div class="col-lg-4 text-center d-none d-lg-block">
+                        <div class="goal-hero-icon-box" style="width: 200px; height: 200px; display: inline-flex; align-items: center; justify-content: center; border-radius: 50%; background: #ffffff; border: 3px solid #ffffff; box-shadow: 0 15px 35px rgba(0, 0, 0, 0.2); overflow: hidden; transition: all 0.5s cubic-bezier(0.34, 1.56, 0.64, 1); margin-left: auto; margin-right: auto;">
+                            <img src="assets/hubi-mascot-sdgs.png" alt="HUBI Mascot" style="width: 100%; height: 100%; object-fit: cover; object-position: center center;" onerror="this.src='assets/hub-logo-shield.png'">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- HORIZONTAL TAB NAVIGATION SYSTEM -->
+        <section class="section-padding bg-site" style="padding: 40px 0;">
+            <div class="container px-4">
+                
+                <!-- VCB style Tab buttons -->
+                <div class="about-tab-nav" role="tablist">
+                    <button class="about-tab-btn active" data-tab="overview" role="tab" aria-selected="true" data-i18n="tab_overview">Giới thiệu chung</button>
+                    <button class="about-tab-btn" data-tab="strategy" role="tab" aria-selected="false" data-i18n="tab_strategy">Chiến lược & Sứ mệnh</button>
+                    <button class="about-tab-btn" data-tab="leadership" role="tab" aria-selected="false" data-i18n="tab_leadership">Ban lãnh đạo</button>
+                    <button class="about-tab-btn" data-tab="history" role="tab" aria-selected="false" data-i18n="tab_history">Lịch sử phát triển</button>
+                </div>
+
+                <!-- TAB CONTENTS -->
+                
+                <!-- TAB 1: OVERVIEW -->
+                <div class="about-content-section active" id="overview-section" role="tabpanel">
+                    <div class="row g-5 align-items-center">
+                        <div class="col-lg-6">
+                            <div class="pe-lg-4">
+                                <span class="chart-title-sub" data-i18n="overview_tag">TỔNG QUAN HỆ SINH THÁI HUB</span>
+                                <h2 class="mb-4 font-heading fw-bold" style="font-size: 2.2rem;" data-i18n="overview_heading">Môi Trường Học Tập Toàn Diện & Sáng Tạo</h2>
+                                <p class="lead text-body mb-4" style="font-size: 1.05rem; line-height: 1.7;" data-i18n="overview_p1">
+                                    Trường Đại học Ngân hàng TP.HCM (HUB) được thành lập từ năm 1976. Với lịch sử gần 50 năm xây dựng và phát triển, HUB tự hào là một trong những trung tâm đào tạo nguồn nhân lực chất lượng cao hàng đầu cả nước trong lĩnh vực tài chính - ngân hàng, kinh tế, quản lý, luật, ngôn ngữ và công nghệ thông tin.
+                                </p>
+                                <p class="text-muted mb-4" style="font-size: 1.05rem; line-height: 1.7;" data-i18n="overview_p2">
+                                    Thực hiện Chiến lược phát triển đến năm 2030 và tầm nhìn 2045, HUB chuyển mình mạnh mẽ sang mô hình đại học đa ngành, liên ngành thông minh. HUB cam kết kiến tạo một hệ sinh thái học tập hiện đại, lồng ghép tiêu chuẩn bền vững SDGs và số hóa toàn diện để chắp cánh cho tài năng của thế hệ trẻ tỏa sáng.
+                                </p>
+                            </div>
+                        </div>
+                        <div class="col-lg-6">
+                            <div class="row g-4">
+                                <div class="col-sm-6">
+                                    <div class="premium-card text-center p-4">
+                                        <div class="framework-logo-box mx-auto" style="width: 60px; height: 60px; font-size: 1.5rem; margin-bottom: 1rem; border-color: rgba(155, 27, 34, 0.2);">
+                                            <i class="fa-solid fa-globe"></i>
+                                        </div>
+                                        <h4 class="font-heading fw-bold mb-1" style="font-size: 1.5rem; color: #9b1b22;">Top 500</h4>
+                                        <p class="small text-muted mb-0" data-i18n="overview_stat_1">THE Impact Ranking thế giới về bền vững</p>
+                                    </div>
+                                </div>
+                                <div class="col-sm-6">
+                                    <div class="premium-card text-center p-4">
+                                        <div class="framework-logo-box mx-auto" style="width: 60px; height: 60px; font-size: 1.5rem; margin-bottom: 1rem; border-color: rgba(23, 55, 110, 0.2);">
+                                            <i class="fa-solid fa-users"></i>
+                                        </div>
+                                        <h4 class="font-heading fw-bold mb-1" style="font-size: 1.5rem; color: #17376e;">15,000+</h4>
+                                        <p class="small text-muted mb-0" data-i18n="overview_stat_2">Sinh viên & Học viên các bậc đào tạo</p>
+                                    </div>
+                                </div>
+                                <div class="col-sm-6">
+                                    <div class="premium-card text-center p-4">
+                                        <div class="framework-logo-box mx-auto" style="width: 60px; height: 60px; font-size: 1.5rem; margin-bottom: 1rem; border-color: rgba(23, 55, 110, 0.2);">
+                                            <i class="fa-solid fa-briefcase"></i>
+                                        </div>
+                                        <h4 class="font-heading fw-bold mb-1" style="font-size: 1.5rem; color: #17376e;">95.8%</h4>
+                                        <p class="small text-muted mb-0" data-i18n="overview_stat_3">Tỷ lệ cử nhân có việc làm sau tốt nghiệp</p>
+                                    </div>
+                                </div>
+                                <div class="col-sm-6">
+                                    <div class="premium-card text-center p-4">
+                                        <div class="framework-logo-box mx-auto" style="width: 60px; height: 60px; font-size: 1.5rem; margin-bottom: 1rem; border-color: rgba(155, 27, 34, 0.2);">
+                                            <i class="fa-solid fa-seedling"></i>
+                                        </div>
+                                        <h4 class="font-heading fw-bold mb-1" style="font-size: 1.5rem; color: #9b1b22;">Eco-Smart</h4>
+                                        <p class="small text-muted mb-0" data-i18n="overview_stat_4">Khuôn viên xanh, chuyển đổi số toàn diện</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Member schools layout -->
+                    <div class="row mt-5 pt-4">
+                        <div class="col-12 text-center mb-5">
+                            <span class="chart-title-sub" data-i18n="member_schools_subtitle">ĐƠN VỊ THÀNH VIÊN TRỰC THUỘC ĐẠI HỌC HUB</span>
+                            <h3 class="font-heading fw-bold" style="font-size: 1.8rem;" data-i18n="member_schools_title">Mô Hình 03 Trường Trực Thuộc Mới</h3>
+                        </div>
+                        
+                        <!-- School 1 -->
+                        <div class="col-lg-4 col-md-6 mb-4">
+                            <div class="premium-card framework-card h-100">
+                                <div class="framework-logo-box" style="border-color: rgba(23, 55, 110, 0.3); color: #17376e;">
+                                    <i class="fa-solid fa-building-columns"></i>
+                                </div>
+                                <h4 class="font-heading fw-bold text-center mb-2" data-i18n="school_1_title">Trường Tài chính - Ngân hàng HUB</h4>
+                                <span class="framework-fullname mb-3" data-i18n="school_1_sub">HUB School of Finance & Banking</span>
+                                <p class="text-center" data-i18n="school_1_desc">Đào tạo chuyên sâu và thực hiện nghiên cứu tiên phong trong lĩnh vực tài chính, ngân hàng, công nghệ tài chính (Fintech), bảo hiểm và quản trị rủi ro định lượng tích hợp.</p>
+                            </div>
+                        </div>
+
+                        <!-- School 2 -->
+                        <div class="col-lg-4 col-md-6 mb-4">
+                            <div class="premium-card framework-card h-100">
+                                <div class="framework-logo-box" style="border-color: rgba(155, 27, 34, 0.3); color: #9b1b22;">
+                                    <i class="fa-solid fa-scale-balanced"></i>
+                                </div>
+                                <h4 class="font-heading fw-bold text-center mb-2" data-i18n="school_2_title">Trường Kinh tế Luật - Ngôn ngữ HUB</h4>
+                                <span class="framework-fullname mb-3" data-i18n="school_2_sub">HUB School of Economics, Law & Languages</span>
+                                <p class="text-center" data-i18n="school_2_desc">Đào tạo kinh tế học ứng dụng, pháp luật kinh tế quốc tế và khối ngôn ngữ ứng dụng thương mại, rèn luyện tư duy liên ngành hội nhập và kỹ năng công dân toàn cầu.</p>
+                            </div>
+                        </div>
+
+                        <!-- School 3 -->
+                        <div class="col-lg-4 col-md-12 mb-4">
+                            <div class="premium-card framework-card h-100">
+                                <div class="framework-logo-box" style="border-color: rgba(23, 55, 110, 0.3); color: #17376e;">
+                                    <i class="fa-solid fa-laptop-code"></i>
+                                </div>
+                                <h4 class="font-heading fw-bold text-center mb-2" data-i18n="school_3_title">Trường Kinh doanh Công nghệ số HUB</h4>
+                                <span class="framework-fullname mb-3" data-i18n="school_3_sub">HUB School of Digital Business & Technology</span>
+                                <p class="text-center" data-i18n="school_3_desc">Pioneers đào tạo về khoa học máy tính, hệ thống thông tin quản lý, khoa học dữ liệu, quản trị kinh doanh, logistics thông minh và đổi mới sáng tạo học đường.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Campus Complex Section -->
+                    <div class="row mt-5 pt-5" id="campus-section" style="border-top: 1px solid var(--border-color);">
+                        <div class="col-12 text-center mb-5">
+                            <span class="chart-title-sub" data-i18n="campus_section_subtitle">HỆ THỐNG CƠ SỞ VẬT CHẤT XANH & THÔNG MINH CỦA HUB</span>
+                            <h3 class="font-heading fw-bold" style="font-size: 1.8rem;" data-i18n="campus_section_title">Hệ Thống 03 Cơ Sở Đào Tạo HUB</h3>
+                            <p class="text-muted max-w-700 mx-auto mt-3" data-i18n="campus_section_desc">Hệ sinh thái cơ sở vật chất đồng bộ phục vụ đào tạo đa ngành và liên ngành tại 3 cơ sở (Quận 1 và TP. Thủ Đức), được quy hoạch hiện đại tích hợp các giải pháp phát triển bền vững.</p>
+                        </div>
+                        
+                        <!-- Full Width Column: Campus Slider -->
+                        <div class="col-12 mb-4 d-flex flex-column">
+                            <div class="campus-slider-wrapper">
+                                <div class="campus-slider">
+                                    <!-- Building 0: Tổng quan khuôn viên HUB -->
+                                    <div class="campus-slide-item">
+                                        <div class="premium-card h-100 p-0 overflow-hidden" style="border: 1px solid var(--border-color);">
+                                            <div style="height: 150px; overflow: hidden;">
+                                                <img src="assets/campus-overview.jpg" alt="Tổng quan khuôn viên HUB" style="width: 100%; height: 100%; object-fit: cover;">
+                                            </div>
+                                            <div class="p-3">
+                                                <h5 class="font-heading fw-bold mb-2" style="font-size: 0.95rem; color: #17376e;" data-i18n="campus_map_title">Tổng quan các cơ sở đào tạo HUB</h5>
+                                                <p class="small text-muted mb-0" style="line-height: 1.4; font-size: 0.78rem;" data-i18n="campus_map_desc">Toàn cảnh tổ hợp các cơ sở đào tạo thông minh, xanh và hiện đại của HUB tại TP. Hồ Chí Minh, tích hợp các giải pháp phát triển bền vững và chuyển đổi số toàn diện.</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <!-- Building SDGs Square: Quảng trường SDGs Giảng đường A -->
+                                    <div class="campus-slide-item">
+                                        <div class="premium-card h-100 p-0 overflow-hidden" style="border: 1px solid var(--border-color);">
+                                            <div style="height: 150px; overflow: hidden;">
+                                                <img src="assets/campus-sdg-square.jpg" alt="Quảng trường SDGs Giảng đường A" style="width: 100%; height: 100%; object-fit: cover;">
+                                            </div>
+                                            <div class="p-3">
+                                                <h5 class="font-heading fw-bold mb-2" style="font-size: 0.95rem; color: #17376e;" data-i18n="building_sdg_square_title">Quảng trường SDGs Giảng đường A</h5>
+                                                <p class="small text-muted mb-0" style="line-height: 1.4; font-size: 0.78rem;" data-i18n="building_sdg_square_desc">Tổ hợp khuôn viên xanh hiện đại trước Giảng đường A cơ sở Thủ Đức, nổi bật với biểu tượng HUB ở trung tâm và 17 khối tượng đại diện cho 17 Mục tiêu Phát triển Bền vững (SDGs) của Liên Hợp Quốc bao quanh.</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <!-- Building 1: Cơ sở Quận 1 (HQ) -->
+                                    <div class="campus-slide-item">
+                                        <div class="premium-card h-100 p-0 overflow-hidden" style="border: 1px solid var(--border-color);">
+                                            <div style="height: 150px; overflow: hidden;">
+                                                <img src="assets/campus-q1.jpg" alt="Cơ sở Quận 1" style="width: 100%; height: 100%; object-fit: cover;">
+                                            </div>
+                                            <div class="p-3">
+                                                <h5 class="font-heading fw-bold mb-2" style="font-size: 0.95rem; color: #17376e;" data-i18n="building_hq_title">Cơ sở Quận 1</h5>
+                                                <p class="small text-muted mb-0" style="line-height: 1.4; font-size: 0.78rem;" data-i18n="building_hq_desc">Trung tâm hành chính và điều hành toàn diện của HUB, nổi bật với thiết kế hình vòng cung đặc trưng, biểu tượng cho sự cởi mở, hội nhập và kết nối giáo dục toàn cầu.</p>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <!-- Building 2: Thư viện Trung tâm -->
+                                    <div class="campus-slide-item">
+                                        <div class="premium-card h-100 p-0 overflow-hidden" style="border: 1px solid var(--border-color);">
+                                            <div style="height: 150px; overflow: hidden;">
+                                                <img src="assets/hub-building-library.jpg" alt="Thư viện Trung tâm" style="width: 100%; height: 100%; object-fit: cover;">
+                                            </div>
+                                            <div class="p-3">
+                                                <h5 class="font-heading fw-bold mb-2" style="font-size: 0.95rem; color: #17376e;" data-i18n="building_library_title">Thư viện Trung tâm</h5>
+                                                <p class="small text-muted mb-0" style="line-height: 1.4; font-size: 0.78rem;" data-i18n="building_library_desc">Không gian học tập hiện đại với thiết kế vòm kính tròn đặc trưng, trang bị hệ thống quản lý thư viện số thông minh, hàng ngàn đầu tài liệu và khu vực tự học tiện nghi.</p>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <!-- Building 3: Hội trường Lớn -->
+                                    <div class="campus-slide-item">
+                                        <div class="premium-card h-100 p-0 overflow-hidden" style="border: 1px solid var(--border-color);">
+                                            <div style="height: 150px; overflow: hidden;">
+                                                <img src="assets/hub-building-hall.jpg" alt="Hội trường Lớn" style="width: 100%; height: 100%; object-fit: cover;">
+                                            </div>
+                                            <div class="p-3">
+                                                <h5 class="font-heading fw-bold mb-2" style="font-size: 0.95rem; color: #17376e;" data-i18n="building_hall_title">Hội trường Lớn</h5>
+                                                <p class="small text-muted mb-0" style="line-height: 1.4; font-size: 0.78rem;" data-i18n="building_hall_desc">Tòa nhà đa năng thiết kế vòm bát giác xanh dương độc đáo, sức chứa hàng ngàn chỗ ngồi, nơi diễn ra các buổi lễ tốt nghiệp trọng đại, hội thảo quốc tế và sinh hoạt văn hóa lớn.</p>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <!-- Building 4: Phòng học thông minh -->
+                                    <div class="campus-slide-item">
+                                        <div class="premium-card h-100 p-0 overflow-hidden" style="border: 1px solid var(--border-color);">
+                                            <div style="height: 150px; overflow: hidden;">
+                                                <img src="assets/campus-smart-classroom.jpg" alt="Phòng học thông minh" style="width: 100%; height: 100%; object-fit: cover;">
+                                            </div>
+                                            <div class="p-3">
+                                                <h5 class="font-heading fw-bold mb-2" style="font-size: 0.95rem; color: #17376e;" data-i18n="building_lecture_title">Phòng học thông minh</h5>
+                                                <p class="small text-muted mb-0" style="line-height: 1.4; font-size: 0.78rem;" data-i18n="building_lecture_desc">Hệ thống phòng học thông minh (Smart Classrooms) hiện đại, trang bị màn hình tương tác đa điểm, bục giảng số hóa và bàn ghế di động linh hoạt hỗ trợ học tập tương tác.</p>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <!-- Building 5: Ký túc xá -->
+                                    <div class="campus-slide-item">
+                                        <div class="premium-card h-100 p-0 overflow-hidden" style="border: 1px solid var(--border-color);">
+                                            <div style="height: 150px; overflow: hidden;">
+                                                <img src="assets/campus-dormitory.jpg" alt="Ký túc xá" style="width: 100%; height: 100%; object-fit: cover;">
+                                            </div>
+                                            <div class="p-3">
+                                                <h5 class="font-heading fw-bold mb-2" style="font-size: 0.95rem; color: #17376e;" data-i18n="building_dormitory_title">Ký túc xá</h5>
+                                                <p class="small text-muted mb-0" style="line-height: 1.4; font-size: 0.78rem;" data-i18n="building_dormitory_desc">Khu nội trú hiện đại và văn minh, cung cấp không gian sinh hoạt, tự học và nghỉ ngơi tiện nghi, an toàn cho hàng ngàn sinh viên HUB học tập tại cơ sở Thủ Đức.</p>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <!-- Building 6: Nhà Hiệu bộ -->
+                                    <div class="campus-slide-item">
+                                        <div class="premium-card h-100 p-0 overflow-hidden" style="border: 1px solid var(--border-color);">
+                                            <div style="height: 150px; overflow: hidden;">
+                                                <img src="assets/campus-admin.jpg" alt="Nhà Hiệu bộ" style="width: 100%; height: 100%; object-fit: cover;">
+                                            </div>
+                                            <div class="p-3">
+                                                <h5 class="font-heading fw-bold mb-2" style="font-size: 0.95rem; color: #17376e;" data-i18n="building_admin_title">Nhà Hiệu bộ</h5>
+                                                <p class="small text-muted mb-0" style="line-height: 1.4; font-size: 0.78rem;" data-i18n="building_admin_desc">Trung tâm hành chính và điều hành các hoạt động của cơ sở 2 Thủ Đức, với thiết kế hiện đại, không gian làm việc chuyên nghiệp phục vụ công tác quản lý và hỗ trợ người học.</p>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <!-- Building 7: Giảng đường C -->
+                                    <div class="campus-slide-item">
+                                        <div class="premium-card h-100 p-0 overflow-hidden" style="border: 1px solid var(--border-color);">
+                                            <div style="height: 150px; overflow: hidden;">
+                                                <img src="assets/campus-lecture-c.jpg" alt="Giảng đường C" style="width: 100%; height: 100%; object-fit: cover;">
+                                            </div>
+                                            <div class="p-3">
+                                                <h5 class="font-heading fw-bold mb-2" style="font-size: 0.95rem; color: #17376e;" data-i18n="building_lecture_c_title">Giảng đường C</h5>
+                                                <p class="small text-muted mb-0" style="line-height: 1.4; font-size: 0.78rem;" data-i18n="building_lecture_c_desc">Tòa nhà giảng đường thiết kế vòng cung uốn lượn hiện đại, trang bị các phòng học thông minh (Smart Classrooms), giảng đường lớn và sân thi đấu bóng chuyền ngoài trời.</p>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <!-- Building 8: Nhà nghỉ Giảng viên -->
+                                    <div class="campus-slide-item">
+                                        <div class="premium-card h-100 p-0 overflow-hidden" style="border: 1px solid var(--border-color);">
+                                            <div style="height: 150px; overflow: hidden;">
+                                                <img src="assets/campus-guesthouse.jpg" alt="Nhà nghỉ Giảng viên" style="width: 100%; height: 100%; object-fit: cover;">
+                                            </div>
+                                            <div class="p-3">
+                                                <h5 class="font-heading fw-bold mb-2" style="font-size: 0.95rem; color: #17376e;" data-i18n="building_guesthouse_title">Nhà nghỉ Giảng viên</h5>
+                                                <p class="small text-muted mb-0" style="line-height: 1.4; font-size: 0.78rem;" data-i18n="building_guesthouse_desc">Khu nhà nghỉ mang phong cách kiến trúc Pháp cổ điển cao cấp, tạo không gian nghỉ ngơi yên tĩnh, tiện nghi và thư thái cho các giảng viên, chuyên gia đến làm việc và giảng dạy.</p>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <!-- Building 9: Phòng thi đấu E-Sports -->
+                                    <div class="campus-slide-item">
+                                        <div class="premium-card h-100 p-0 overflow-hidden" style="border: 1px solid var(--border-color);">
+                                            <div style="height: 150px; overflow: hidden;">
+                                                <img src="assets/csvc-esport.jpg" alt="Phòng thi đấu E-Sports" style="width: 100%; height: 100%; object-fit: cover;">
+                                            </div>
+                                            <div class="p-3">
+                                                <h5 class="font-heading fw-bold mb-2" style="font-size: 0.95rem; color: #17376e;" data-i18n="building_esport_title">Phòng thi đấu E-Sports</h5>
+                                                <p class="small text-muted mb-0" style="line-height: 1.4; font-size: 0.78rem;" data-i18n="building_esport_desc">Không gian thi đấu thể thao điện tử hiện đại, trang bị cấu hình máy PC gaming cao cấp, ghế chuyên dụng và hệ thống cách âm đạt chuẩn thi đấu chuyên nghiệp.</p>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <!-- Building 10: Phòng khánh tiết -->
+                                    <div class="campus-slide-item">
+                                        <div class="premium-card h-100 p-0 overflow-hidden" style="border: 1px solid var(--border-color);">
+                                            <div style="height: 150px; overflow: hidden;">
+                                                <img src="assets/csvc-stateroom.jpg" alt="Phòng khánh tiết" style="width: 100%; height: 100%; object-fit: cover;">
+                                            </div>
+                                            <div class="p-3">
+                                                <h5 class="font-heading fw-bold mb-2" style="font-size: 0.95rem; color: #17376e;" data-i18n="building_stateroom_title">Phòng khánh tiết</h5>
+                                                <p class="small text-muted mb-0" style="line-height: 1.4; font-size: 0.78rem;" data-i18n="building_stateroom_desc">Không gian hội họp cao cấp mang phong cách ấm cúng, sang trọng, nơi đón tiếp các nguyên thủ, đối tác quốc tế và tổ chức các cuộc họp học thuật cấp cao.</p>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <!-- Building 11: Khuôn viên giảng đường B -->
+                                    <div class="campus-slide-item">
+                                        <div class="premium-card h-100 p-0 overflow-hidden" style="border: 1px solid var(--border-color);">
+                                            <div style="height: 150px; overflow: hidden;">
+                                                <img src="assets/csvc-campus.jpg" alt="Khuôn viên giảng đường B" style="width: 100%; height: 100%; object-fit: cover;">
+                                            </div>
+                                            <div class="p-3">
+                                                <h5 class="font-heading fw-bold mb-2" style="font-size: 0.95rem; color: #17376e;" data-i18n="building_ilovehub_title">Khuôn viên giảng đường B</h5>
+                                                <p class="small text-muted mb-0" style="line-height: 1.4; font-size: 0.78rem;" data-i18n="building_ilovehub_desc">Không gian khuôn viên xanh mát trước dãy giảng đường B hiện đại, nổi bật với biểu tượng chữ 'I [heart] HUB' rực rỡ - điểm check-in và sinh hoạt ngoài trời yêu thích của sinh viên.</p>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <!-- Building 12: Phòng thực hành MB Lab -->
+                                    <div class="campus-slide-item">
+                                        <div class="premium-card h-100 p-0 overflow-hidden" style="border: 1px solid var(--border-color);">
+                                            <div style="height: 150px; overflow: hidden;">
+                                                <img src="assets/csvc-mblab.jpg" alt="Phòng thực hành MB Lab" style="width: 100%; height: 100%; object-fit: cover;">
+                                            </div>
+                                            <div class="p-3">
+                                                <h5 class="font-heading fw-bold mb-2" style="font-size: 0.95rem; color: #17376e;" data-i18n="building_mblab_title">Phòng thực hành MB Lab</h5>
+                                                <p class="small text-muted mb-0" style="line-height: 1.4; font-size: 0.78rem;" data-i18n="building_mblab_desc">Phòng mô phỏng ngân hàng thực tế do MB Bank tài trợ, trang bị bàn ghế thiết kế lục giác lắp ghép năng động và hệ thống phần mềm nghiệp vụ ngân hàng cốt lõi.</p>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <!-- Building 13: Phòng xử án giả định -->
+                                    <div class="campus-slide-item">
+                                        <div class="premium-card h-100 p-0 overflow-hidden" style="border: 1px solid var(--border-color);">
+                                            <div style="height: 150px; overflow: hidden;">
+                                                <img src="assets/csvc-mootcourt.jpg" alt="Phòng xử án giả định" style="width: 100%; height: 100%; object-fit: cover;">
+                                            </div>
+                                            <div class="p-3">
+                                                <h5 class="font-heading fw-bold mb-2" style="font-size: 0.95rem; color: #17376e;" data-i18n="building_mootcourt_title">Phòng xử án giả định</h5>
+                                                <p class="small text-muted mb-0" style="line-height: 1.4; font-size: 0.78rem;" data-i18n="building_mootcourt_desc">Không gian thực hành mô phỏng phòng xử án pháp lý chuyên nghiệp dành cho sinh viên ngành Luật Kinh tế rèn luyện kỹ năng tranh tụng thực chiến.</p>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <!-- Building 14: Nhà thi đấu đa năng -->
+                                    <div class="campus-slide-item">
+                                        <div class="premium-card h-100 p-0 overflow-hidden" style="border: 1px solid var(--border-color);">
+                                            <div style="height: 150px; overflow: hidden;">
+                                                <img src="assets/csvc-sports-arena.jpg" alt="Nhà thi đấu đa năng" style="width: 100%; height: 100%; object-fit: cover;">
+                                            </div>
+                                            <div class="p-3">
+                                                <h5 class="font-heading fw-bold mb-2" style="font-size: 0.95rem; color: #17376e;" data-i18n="building_sports_arena_title">Nhà thi đấu đa năng</h5>
+                                                <p class="small text-muted mb-0" style="line-height: 1.4; font-size: 0.78rem;" data-i18n="building_sports_arena_desc">Không gian luyện tập và thi đấu thể thao trong nhà hiện đại, trang bị sân bóng rổ, thảm đấu bóng chuyền, cầu lông và khán đài phục vụ các giải đấu học đường.</p>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <!-- Building 15: Sân Pickleball & Tennis -->
+                                    <div class="campus-slide-item">
+                                        <div class="premium-card h-100 p-0 overflow-hidden" style="border: 1px solid var(--border-color);">
+                                            <div style="height: 150px; overflow: hidden;">
+                                                <img src="assets/csvc-pickleball.jpg" alt="Sân Pickleball & Tennis" style="width: 100%; height: 100%; object-fit: cover;">
+                                            </div>
+                                            <div class="p-3">
+                                                <h5 class="font-heading fw-bold mb-2" style="font-size: 0.95rem; color: #17376e;" data-i18n="building_pickleball_title">Sân Pickleball & Tennis</h5>
+                                                <p class="small text-muted mb-0" style="line-height: 1.4; font-size: 0.78rem;" data-i18n="building_pickleball_desc">Tổ hợp sân thể thao ngoài trời hiện đại bao gồm các sân Tennis chuyên dụng và cụm sân Pickleball HUB xanh mát phục vụ phong trào thể chất năng động.</p>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <!-- Building 16: Machine Learning & Blockchain Lab -->
+                                    <div class="campus-slide-item">
+                                        <div class="premium-card h-100 p-0 overflow-hidden" style="border: 1px solid var(--border-color);">
+                                            <div style="height: 150px; overflow: hidden;">
+                                                <img src="assets/csvc-blockchain.jpg" alt="Phòng thực hành Machine Learning & Blockchain" style="width: 100%; height: 100%; object-fit: cover;">
+                                            </div>
+                                            <div class="p-3">
+                                                <h5 class="font-heading fw-bold mb-2" style="font-size: 0.95rem; color: #17376e;" data-i18n="building_blockchain_title">Phòng thực hành Machine Learning & Blockchain</h5>
+                                                <p class="small text-muted mb-0" style="line-height: 1.4; font-size: 0.78rem;" data-i18n="building_blockchain_desc">Phòng nghiên cứu và thực hành chuyên sâu về học máy và công nghệ chuỗi khối, trang bị các trạm máy tính cấu hình cao hỗ trợ phát triển thuật toán và mô hình số hóa.</p>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <!-- Building 17: HUB Traditional Room -->
+                                    <div class="campus-slide-item">
+                                        <div class="premium-card h-100 p-0 overflow-hidden" style="border: 1px solid var(--border-color);">
+                                            <div style="height: 150px; overflow: hidden;">
+                                                <img src="assets/csvc-traditional.jpg" alt="Phòng truyền thống HUB" style="width: 100%; height: 100%; object-fit: cover;">
+                                            </div>
+                                            <div class="p-3">
+                                                <h5 class="font-heading fw-bold mb-2" style="font-size: 0.95rem; color: #17376e;" data-i18n="building_traditional_title">Phòng truyền thống HUB</h5>
+                                                <p class="small text-muted mb-0" style="line-height: 1.4; font-size: 0.78rem;" data-i18n="building_traditional_desc">Không gian trưng bày lịch sử gần 50 năm phát triển chói lọi của HUB, nơi lưu giữ các hiện vật quý giá, huân chương danh giá và là nơi học tập của sinh viên.</p>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <!-- Building 18: National Defense & Security Zone -->
+                                    <div class="campus-slide-item">
+                                        <div class="premium-card h-100 p-0 overflow-hidden" style="border: 1px solid var(--border-color);">
+                                            <div style="height: 150px; overflow: hidden;">
+                                                <img src="assets/csvc-defense-gate.jpg" alt="Khu học tập Giáo dục Quốc phòng và An ninh" style="width: 100%; height: 100%; object-fit: cover;">
+                                            </div>
+                                            <div class="p-3">
+                                                <h5 class="font-heading fw-bold mb-2" style="font-size: 0.95rem; color: #17376e;" data-i18n="building_defense_gate_title">Khu học tập Giáo dục Quốc phòng và An ninh</h5>
+                                                <p class="small text-muted mb-0" style="line-height: 1.4; font-size: 0.78rem;" data-i18n="building_defense_gate_desc">Trung tâm đào tạo Giáo dục Quốc phòng và An ninh chuyên biệt trong khuôn viên, trang bị bảng chỉ dẫn trực quan lớn và các phòng học lý thuyết quân sự đồng bộ.</p>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <!-- Building 19: Tactical Obstacle Course -->
+                                    <div class="campus-slide-item">
+                                        <div class="premium-card h-100 p-0 overflow-hidden" style="border: 1px solid var(--border-color);">
+                                            <div style="height: 150px; overflow: hidden;">
+                                                <img src="assets/csvc-defense-obstacle.jpg" alt="Bãi tập vật cản chiến thuật Quốc phòng và An ninh" style="width: 100%; height: 100%; object-fit: cover;">
+                                            </div>
+                                            <div class="p-3">
+                                                <h5 class="font-heading fw-bold mb-2" style="font-size: 0.95rem; color: #17376e;" data-i18n="building_defense_obstacle_title">Bãi tập vật cản chiến thuật Quốc phòng và An ninh</h5>
+                                                <p class="small text-muted mb-0" style="line-height: 1.4; font-size: 0.78rem;" data-i18n="building_defense_obstacle_desc">Khu vực huấn luyện thực địa trang bị các chướng ngại vật quân sự tiêu chuẩn như hàng rào dây kẽm gai, bia bắn bia và ụ đất phòng thủ chiến thuật.</p>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <!-- Building 20: Grenade Throwing Range -->
+                                    <div class="campus-slide-item">
+                                        <div class="premium-card h-100 p-0 overflow-hidden" style="border: 1px solid var(--border-color);">
+                                            <div style="height: 150px; overflow: hidden;">
+                                                <img src="assets/csvc-defense-grenade.jpg" alt="Bãi ném lựu đạn kỹ thuật Quốc phòng và An ninh" style="width: 100%; height: 100%; object-fit: cover;">
+                                            </div>
+                                            <div class="p-3">
+                                                <h5 class="font-heading fw-bold mb-2" style="font-size: 0.95rem; color: #17376e;" data-i18n="building_defense_grenade_title">Bãi ném lựu đạn kỹ thuật Quốc phòng và An ninh</h5>
+                                                <p class="small text-muted mb-0" style="line-height: 1.4; font-size: 0.78rem;" data-i18n="building_defense_grenade_desc">Sân tập ném lựu đạn ngoài trời với sơ đồ vạch thước đo kỹ thuật chuẩn xác, phục vụ môn học kỹ thuật chiến đấu bộ binh thực hành bài bản, an toàn.</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <!-- Slider Navigation Arrows -->
+                                <button class="slider-arrow arrow-left" aria-label="Slide left"><i class="bi bi-chevron-left"></i></button>
+                                <button class="slider-arrow arrow-right" aria-label="Slide right"><i class="bi bi-chevron-right"></i></button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+
+                <!-- TAB 2: STRATEGY & MISSION -->
+                <div class="about-content-section" id="strategy-section" role="tabpanel">
+                    <div class="row g-4 mb-5">
+                        
+                        <!-- Triết lý giáo dục -->
+                        <div class="col-md-6 col-lg-3">
+                            <div class="premium-card text-center p-4 h-100" style="border-top: 4px solid #17376e;">
+                                <div class="framework-logo-box mx-auto" style="width: 50px; height: 50px; font-size: 1.35rem; color: #17376e; border-color: rgba(23, 55, 110, 0.2);">
+                                    <i class="fa-solid fa-compass"></i>
+                                </div>
+                                <h5 class="font-heading fw-bold" data-i18n="strat_phil_title">Triết lý giáo dục</h5>
+                                <p class="text-gradient-red fw-bold mb-2">Khai phóng - Liên ngành - Trải nghiệm</p>
+                                <p class="small text-muted" data-i18n="strat_phil_desc">Giúp người học tự khai phá tiềm năng cá nhân, đào tạo liên ngành ứng dụng công nghệ số và trưởng thành toàn diện qua các hoạt động trải nghiệm thực tế.</p>
+                            </div>
+                        </div>
+
+                        <!-- Hệ giá trị cốt lõi -->
+                        <div class="col-md-6 col-lg-3">
+                            <div class="premium-card text-center p-4 h-100" style="border-top: 4px solid #9b1b22;">
+                                <div class="framework-logo-box mx-auto" style="width: 50px; height: 50px; font-size: 1.35rem; color: #9b1b22; border-color: rgba(155, 27, 34, 0.2);">
+                                    <i class="fa-solid fa-gem"></i>
+                                </div>
+                                <h5 class="font-heading fw-bold" data-i18n="strat_val_title">Hệ giá trị cốt lõi</h5>
+                                <p class="text-gradient-red fw-bold mb-2">Toàn diện – Khác biệt – Đổi mới</p>
+                                <p class="small text-muted" data-i18n="strat_val_desc">Đặt sự phát triển toàn diện làm trọng tâm, tôn trọng và nuôi dưỡng bản sắc khác biệt để vươn lên đỉnh cao, khuyến khích tinh thần đổi mới đột phá.</p>
+                            </div>
+                        </div>
+
+                        <!-- Sứ mệnh -->
+                        <div class="col-md-6 col-lg-3">
+                            <div class="premium-card text-center p-4 h-100" style="border-top: 4px solid #17376e;">
+                                <div class="framework-logo-box mx-auto" style="width: 50px; height: 50px; font-size: 1.35rem; color: #17376e; border-color: rgba(23, 55, 110, 0.2);">
+                                    <i class="fa-solid fa-rocket"></i>
+                                </div>
+                                <h5 class="font-heading fw-bold mb-2" data-i18n="strat_mission_title">Sứ mệnh HUB</h5>
+                                <p class="small text-muted mt-2" data-i18n="strat_mission_desc">Cung cấp nguồn nhân lực chất lượng cao đáp ứng tiêu chuẩn khu vực và toàn cầu, thực hiện nghiên cứu khoa học có sức ảnh hưởng, phục vụ đắc lực cộng đồng và chắp cánh tư duy sáng tạo đột phá.</p>
+                            </div>
+                        </div>
+
+                        <!-- Tầm nhìn -->
+                        <div class="col-md-6 col-lg-3">
+                            <div class="premium-card text-center p-4 h-100" style="border-top: 4px solid #9b1b22;">
+                                <div class="framework-logo-box mx-auto" style="width: 50px; height: 50px; font-size: 1.35rem; color: #9b1b22; border-color: rgba(155, 27, 34, 0.2);">
+                                    <i class="fa-solid fa-eye"></i>
+                                </div>
+                                <h5 class="font-heading fw-bold mb-2" data-i18n="strat_vision_title">Tầm nhìn HUB</h5>
+                                <p class="small text-muted mt-2" data-i18n="strat_vision_desc">Đến năm 2030 trở thành đại học đa ngành, liên ngành thông minh, lọt Top 500 thế giới về tác động bền vững THE Impact Rankings. Tầm nhìn 2045 đạt uy tín học thuật hàng đầu Châu Á.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Strategic Objectives Document Details -->
+                    <div class="row align-items-center g-5 pt-4">
+                        <div class="col-lg-7">
+                            <span class="chart-title-sub" data-i18n="strat_doc_tag">VĂN BẢN CHIẾN LƯỢC CHÍNH THỨC</span>
+                            <h3 class="font-heading fw-bold mb-4" style="font-size: 1.8rem;" data-i18n="strat_doc_heading">Quyết định 709/QĐ-ĐHNH phê duyệt Chiến lược phát triển đến năm 2030</h3>
+                            <p class="text-body mb-4" style="line-height: 1.6;" data-i18n="strat_doc_body_1">
+                                Chiến lược phát triển Trường Đại học Ngân hàng TP.HCM đến năm 2030 và tầm nhìn đến năm 2045 (được phê duyệt theo Quyết định số 709/QĐ-ĐHNH) đánh dấu cột mốc chuyển dịch vĩ đại của nhà trường.
+                            </p>
+                            <p class="text-muted mb-4" style="line-height: 1.6;" data-i18n="strat_doc_body_2">
+                                Chiến lược xác định rõ 5 trụ cột phát triển đột phá bao gồm: Đổi mới chương trình đào tạo tích hợp kinh tế số; Xây dựng khuôn viên thông minh (Smart Campus) kết hợp các sáng kiến học đường xanh (Green Initiatives); Đầu tư nghiên cứu khoa học chất lượng cao và chuyển giao tri thức thực tiễn; Đổi mới mô hình quản trị số tinh gọn; và Đẩy mạnh tác động cộng đồng bền vững hướng tới xếp hạng cao trong THE Impact Rankings thế giới.
+                            </p>
+                        </div>
+                        <div class="col-lg-5">
+                            <div class="premium-card p-4 relative" style="overflow: hidden; border-left: 6px solid #9b1b22;">
+                                <div class="official-seal" style="top: 20px; right: 20px; bottom: auto; width: 90px; height: 90px; font-size: 0.4rem; opacity: 0.45;">
+                                    <div class="official-seal-center" style="font-size: 0.5rem; padding: 1px 3px;">PHÊ DUYỆT</div>
+                                </div>
+                                <span class="badge bg-danger mb-3" data-i18n="strat_doc_badge">CHÍNH SÁCH BAN HÀNH</span>
+                                <h5 class="font-heading fw-bold mb-2" style="font-size: 1rem;">QĐ số 709/QĐ-ĐHNH</h5>
+                                <p class="small text-muted mb-3" data-i18n="strat_doc_meta">Ký ban hành: Hội đồng Trường Đại học Ngân hàng TP.HCM</p>
+                                <hr class="border-color my-3">
+                                <ul class="list-unstyled small text-body" style="line-height: 1.8; margin-bottom: 1.5rem;">
+                                    <li><i class="bi bi-check-circle-fill text-danger me-2"></i> <span data-i18n="strat_doc_item_1">Định hướng mô hình đa ngành liên ngành</span></li>
+                                    <li><i class="bi bi-check-circle-fill text-danger me-2"></i> <span data-i18n="strat_doc_item_2">Đạt mục tiêu Top 500 thế giới THE Impact</span></li>
+                                    <li><i class="bi bi-check-circle-fill text-danger me-2"></i> <span data-i18n="strat_doc_item_3">Lồng ghép tiêu chuẩn đào tạo kinh tế xanh SDGs</span></li>
+                                </ul>
+                                <button class="btn-premium btn-sm w-100" id="view-qd709-btn" style="border-radius: 30px; font-weight: 700; font-size: 0.8rem; display: inline-flex; align-items: center; justify-content: center; gap: 8px; background: linear-gradient(135deg, #9b1b22 0%, #17376e 100%); border: none; color: #fff; padding: 0.6rem 1.2rem; transition: all 0.3s ease; box-shadow: 0 4px 15px rgba(155, 27, 34, 0.25);">
+                                    <i class="bi bi-file-earmark-pdf-fill"></i> <span data-i18n="strat_doc_view">XEM VĂN BẢN QUYẾT ĐỊNH</span>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- TAB 3: LEADERSHIP -->
+                <div class="about-content-section" id="leadership-section" role="tabpanel">
+                    <div class="row g-4 justify-content-center">
+                        <div class="col-12 text-center mb-5">
+                            <span class="chart-title-sub" data-i18n="leader_tag">BAN GIÁM HIỆU NHÀ TRƯỜNG</span>
+                            <h3 class="font-heading fw-bold" style="font-size: 1.8rem;" data-i18n="leader_heading">Đội Ngũ Lãnh Đạo Tiên Phong & Kiến Tạo</h3>
+                        </div>
+                        
+                        <!-- Board Chairman -->
+                        <div class="col-lg-3 col-md-6 mb-4">
+                            <div class="premium-card leader-card">
+                                <div class="leader-avatar-box">
+                                    <img src="assets/leader-ha.jpg" alt="NGƯT. PGS. TS. Đoàn Thanh Hà" onerror="this.src='https://cdn-icons-png.flaticon.com/512/3135/3135715.png'">
+                                </div>
+                                <h4 class="font-heading fw-bold" data-i18n="leader_1_name">NGƯT. PGS. TS. Đoàn Thanh Hà</h4>
+                                <div class="leader-title" data-i18n="leader_1_title">Chủ tịch Hội đồng Trường</div>
+                                <p class="small" data-i18n="leader_1_desc">Bí thư Đảng ủy, Chủ tịch Hội đồng Trường Đại học Ngân hàng TP.HCM. Định hướng, phê duyệt kế hoạch phát triển chiến lược dài hạn và các chính sách quản trị vĩ mô của nhà trường.</p>
+                            </div>
+                        </div>
+
+                        <!-- President -->
+                        <div class="col-lg-3 col-md-6 mb-4">
+                            <div class="premium-card leader-card">
+                                <div class="leader-avatar-box">
+                                    <img src="assets/leader-trung.jpg" alt="GS. TS. Nguyễn Đức Trung" onerror="this.src='https://cdn-icons-png.flaticon.com/512/3135/3135715.png'">
+                                </div>
+                                <h4 class="font-heading fw-bold" data-i18n="leader_2_name">GS. TS. Nguyễn Đức Trung</h4>
+                                <div class="leader-title" data-i18n="leader_2_title">Hiệu Trưởng</div>
+                                <p class="small" data-i18n="leader_2_desc">Phó Bí thư Đảng ủy, Hiệu trưởng. Chịu trách nhiệm quản lý, điều hành toàn diện các hoạt động đào tạo, nghiên cứu khoa học, hợp tác quốc tế và phát triển chiến lược số hóa.</p>
+                            </div>
+                        </div>
+
+                        <!-- Vice President 1 -->
+                        <div class="col-lg-3 col-md-6 mb-4">
+                            <div class="premium-card leader-card">
+                                <div class="leader-avatar-box">
+                                    <img src="assets/leader-dao.jpg" alt="PGS. TS. Hạ Thị Thiều Dao" onerror="this.src='https://cdn-icons-png.flaticon.com/512/3135/3135715.png'">
+                                </div>
+                                <h4 class="font-heading fw-bold" data-i18n="leader_3_name">PGS. TS. Hạ Thị Thiều Dao</h4>
+                                <div class="leader-title" data-i18n="leader_3_title">Phó Hiệu Trưởng</div>
+                                <p class="small" data-i18n="leader_3_desc">Phó Hiệu trưởng nhà trường. Phụ trách công tác quản lý đào tạo, phát triển chương trình chất lượng cao, các hoạt động trao đổi học thuật và các dự án phát triển xã hội bền vững.</p>
+                            </div>
+                        </div>
+
+                        <!-- Vice President 2 -->
+                        <div class="col-lg-3 col-md-6 mb-4">
+                            <div class="premium-card leader-card">
+                                <div class="leader-avatar-box">
+                                    <img src="assets/leader-phuc.jpg" alt="TS. Nguyễn Trần Phúc" onerror="this.src='https://cdn-icons-png.flaticon.com/512/3135/3135715.png'">
+                                </div>
+                                <h4 class="font-heading fw-bold" data-i18n="leader_4_name">TS. Nguyễn Trần Phúc</h4>
+                                <div class="leader-title" data-i18n="leader_4_title">Phó Hiệu Trưởng</div>
+                                <p class="small" data-i18n="leader_4_desc">Phó Hiệu trưởng nhà trường. Phụ trách công tác quản trị cơ sở vật chất, đầu tư công nghệ số, xây dựng hệ sinh thái thông minh (Smart Campus) và quan hệ doanh nghiệp.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- TAB 4: HISTORY & MILESTONES -->
+                <div class="about-content-section" id="history-section" role="tabpanel">
+                    <div class="col-12 text-center mb-5">
+                        <span class="chart-title-sub" data-i18n="hist_tag">HÀNH TRÌNH KHÔNG NGỪNG PHÁT TRIỂN</span>
+                        <h3 class="font-heading fw-bold" style="font-size: 1.8rem;" data-i18n="hist_heading">Các Mốc Lịch Sử Phát Triển Chói Lọi</h3>
+                    </div>
+                    
+                    <div class="about-timeline">
+                        <!-- 1976 - 1980 -->
+                        <div class="about-timeline-item">
+                            <div class="about-timeline-dot"></div>
+                            <div class="about-timeline-year">1976 - 1980</div>
+                            <div class="premium-card about-timeline-card">
+                                <h4 class="font-heading fw-bold" data-i18n="hist_1_title">Thành lập Cơ sở II và Trường Trung học Ngân hàng 3 TW</h4>
+                                <p data-i18n="hist_1_desc">Ngày 16/12/1976, Tổng giám đốc NHNN ký Quyết định số 1229/NH-TCCB thành lập Cơ sở II Trường Cao cấp Nghiệp vụ Ngân hàng và Trường Trung học Ngân hàng 3 TW tại TP.HCM đào tạo hệ trung học chuyên nghiệp và nghiệp vụ ngắn hạn.</p>
+                            </div>
+                        </div>
+
+                        <!-- 1980 - 1986 -->
+                        <div class="about-timeline-item">
+                            <div class="about-timeline-dot"></div>
+                            <div class="about-timeline-year">1980 - 1986</div>
+                            <div class="premium-card about-timeline-card">
+                                <h4 class="font-heading fw-bold" data-i18n="hist_2_title">Đào tạo Đại học chính quy chuyên ngành Ngân hàng</h4>
+                                <p data-i18n="hist_2_desc">Quyết định số 149/TTg ngày 08/5/1980 của Thủ tướng Chính phủ cho phép Cơ sở II Trường Cao cấp Nghiệp vụ Ngân hàng được đào tạo hệ Đại học chính quy chuyên ngành Ngân hàng.</p>
+                            </div>
+                        </div>
+
+                        <!-- 1986 - 1993 -->
+                        <div class="about-timeline-item">
+                            <div class="about-timeline-dot"></div>
+                            <div class="about-timeline-year">1986 - 1993</div>
+                            <div class="premium-card about-timeline-card">
+                                <h4 class="font-heading fw-bold" data-i18n="hist_3_title">Thành lập Trường Cao cấp nghiệp vụ Ngân hàng - TP.HCM</h4>
+                                <p data-i18n="hist_3_desc">Quyết định số 169/NH-QĐ ngày 23/3/1986 của Tổng giám đốc NHNN chính thức thành lập Trường Cao cấp nghiệp vụ Ngân hàng TP.HCM độc lập.</p>
+                            </div>
+                        </div>
+
+                        <!-- 1993 - 1998 -->
+                        <div class="about-timeline-item">
+                            <div class="about-timeline-dot"></div>
+                            <div class="about-timeline-year">1993 - 1998</div>
+                            <div class="premium-card about-timeline-card">
+                                <h4 class="font-heading fw-bold" data-i18n="hist_4_title">Thành lập Trung tâm Đào tạo và NCKH Ngân hàng - Chi nhánh TPHCM</h4>
+                                <p data-i18n="hist_4_desc">Quyết định số 112/TTg ngày 23/3/1993 của Thủ tướng Chính phủ thành lập Trung tâm Đào tạo và NCKH Ngân hàng trực thuộc NHNN, sáp nhập hai trường ngân hàng tại TP.HCM thành một chi nhánh.</p>
+                            </div>
+                        </div>
+
+                        <!-- 1998 - 2003 -->
+                        <div class="about-timeline-item">
+                            <div class="about-timeline-dot"></div>
+                            <div class="about-timeline-year">1998 - 2003</div>
+                            <div class="premium-card about-timeline-card">
+                                <h4 class="font-heading fw-bold" data-i18n="hist_5_title">Học viện Ngân hàng - Phân viện TP. Hồ Chí Minh</h4>
+                                <p data-i18n="hist_5_desc">Quyết định số 30/1998/QĐ-TTg ngày 09/2/1998 của Thủ tướng Chính phủ tổ chức lại Trung tâm Đào tạo và NCKH Ngân hàng thành Học viện Ngân hàng trực thuộc NHNN, bao gồm Phân viện TP. Hồ Chí Minh.</p>
+                            </div>
+                        </div>
+
+                        <!-- 2003 - 2020 -->
+                        <div class="about-timeline-item">
+                            <div class="about-timeline-dot"></div>
+                            <div class="about-timeline-year">2003 - 2020</div>
+                            <div class="premium-card about-timeline-card">
+                                <h4 class="font-heading fw-bold" data-i18n="hist_6_title">Thành lập Trường Đại học Ngân hàng TP. Hồ Chí Minh độc lập</h4>
+                                <p data-i18n="hist_6_desc">Quyết định số 174/2003/QĐ-TTg ngày 20/8/2003 của Thủ tướng Chính phủ chính thức thành lập Trường Đại học Ngân hàng TP. Hồ Chí Minh độc lập trực thuộc Ngân hàng Nhà nước Việt Nam.</p>
+                            </div>
+                        </div>
+
+                        <!-- 2020 đến nay -->
+                        <div class="about-timeline-item">
+                            <div class="about-timeline-dot"></div>
+                            <div class="about-timeline-year">2020 đến nay</div>
+                            <div class="premium-card about-timeline-card" style="border-left: 4px solid #9b1b22;">
+                                <h4 class="font-heading fw-bold text-gradient-red" data-i18n="hist_7_title">Hoạt động theo mô hình quản trị đại học mới</h4>
+                                <p data-i18n="hist_7_desc">Quyết định số 1068/QĐ-NHNN ngày 09/6/2020 của Thống đốc NHNN công nhận Hội đồng Trường nhiệm kỳ 2020 - 2025, bắt đầu hoạt động theo mô hình quản trị đại học Luật Giáo dục Đại học mới.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+    <!-- INTERACTIVE MASCOT CHATBOT (HUBI) -->
+    <div class="chatbot-widget">
+        <button class="chatbot-mascot animate-in" id="chatbot-mascot-btn" aria-label="Nhấp để trò chuyện với HUBI">
+            <img src="assets/hubi-mascot.png" alt="HUBI Mascot Avatar" onerror="this.src='https://cdn-icons-png.flaticon.com/512/3135/3135715.png'">
+            <div class="chatbot-pulse"></div>
+        </button>
+        
+        <div class="premium-card chatbot-window" id="chatbot-window">
+            <div class="chatbot-header">
+                <div class="chatbot-header-info">
+                    <img src="assets/hubi-mascot.png" alt="HUBI Mascot" onerror="this.src='https://cdn-icons-png.flaticon.com/512/3135/3135715.png'">
+                    <div>
+                        <h4 data-i18n="hubi_greeting" class="mb-0">HUBI Xin Chào!</h4>
+                        <span data-i18n="hubi_sub">Trợ lý xanh HUB sẵn sàng hỗ trợ bạn.</span>
+                    </div>
+                </div>
+                <button class="border-0 bg-transparent text-white-50" id="chatbot-close-btn" style="font-size: 1.25rem;"><i class="bi bi-x"></i></button>
+            </div>
+            
+            <div class="chatbot-body" id="chatbot-body">
+                <div class="chat-bubble bot">
+                    <span data-i18n="hubi_welcome_msg">Xin chào! Tôi là HUBI, trợ lý ảo về Phát triển Bền vững tại HUB. Bạn muốn tìm hiểu thông tin nào dưới đây?</span>
+                    <div class="chat-options-box">
+                        <button class="chat-opt-btn" onclick="askHubi('opt_strategy')" data-i18n="opt_strategy">Chiến lược xanh là gì?</button>
+                        <button class="chat-opt-btn" onclick="askHubi('opt_join')" data-i18n="opt_join">Làm thế nào để sinh viên tham gia?</button>
+                        <button class="chat-opt-btn" onclick="askHubi('opt_canteen')" data-i18n="opt_canteen">Canteen xanh hoạt động ra sao?</button>
+                        <button class="chat-opt-btn" onclick="askHubi('opt_solar')" data-i18n="opt_solar">Dự án Điện Mặt Trời Thủ Đức?</button>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="chatbot-footer">
+                <input type="text" class="chatbot-input" id="chatbot-input" placeholder="Nhập câu hỏi của bạn..." data-i18n-placeholder="chatbot_placeholder">
+                <button class="chatbot-send-btn" id="chatbot-send-btn"><i class="bi bi-send-fill"></i></button>
+            </div>
+        </div>
+    </div>
+
+    <!-- EXQUISITE FOOTER -->
+    <footer>
+        <div class="container px-4">
+            <div class="row g-5">
+                
+                <!-- Campus Directory Section -->
+                <div class="col-lg-5">
+                    <div class="d-flex align-items-center gap-3 mb-4">
+                        <img src="assets/hub-logo-shield.png" alt="HUB Logo White" onerror="this.src='assets/hub-logo-vertical-08.png'" style="height: 65px; max-height: 65px; width: auto; object-fit: contain;">
+                        <h4 class="font-heading fw-bold mb-0 footer-brand-text" style="font-size: 1.15rem; line-height: 1.3;" data-i18n="footer_brand">
+                            TRƯỜNG ĐẠI HỌC NGÂN HÀNG<br>THÀNH PHỐ HỒ CHÍ MINH
+                        </h4>
+                    </div>
+                    <ul class="list-unstyled small" style="line-height: 1.8;">
+                        <li class="mb-2"><i class="bi bi-geo-alt-fill text-danger me-2"></i> <span data-i18n="footer_hq">Trụ sở chính: 36 Tôn Thất Đạm, Q.1, TP.HCM</span></li>
+                        <li class="mb-2"><i class="bi bi-geo-alt-fill text-danger me-2"></i> <span data-i18n="footer_campus1">Hàm Nghi: 39 Hàm Nghi, Q.1, TP.HCM</span></li>
+                        <li class="mb-2"><i class="bi bi-geo-alt-fill text-danger me-2"></i> <span data-i18n="footer_campus2">Thủ Đức: 56 Hoàng Diệu 2, TP. Thủ Đức</span></li>
+                    </ul>
+                </div>
+
+                <!-- Learners Quicklinks -->
+                <div class="col-md-6 col-lg-2">
+                    <h5 class="footer-heading" data-i18n="footer_learners">NGƯỜI HỌC</h5>
+                    <ul class="footer-links-list">
+                        <li><a href="https://online.hub.edu.vn/" target="_blank" class="footer-link" data-i18n="footer_portal">Cổng thông tin đào tạo</a></li>
+                        <li><a href="https://estudent.hub.edu.vn/" target="_blank" class="footer-link" data-i18n="footer_estudent">E-Student</a></li>
+                        <li><a href="https://lib.hub.edu.vn/" target="_blank" class="footer-link" data-i18n="footer_library">Thư viện số HUB</a></li>
+                    </ul>
+                </div>
+
+                <!-- Staff & Alumni Quicklinks -->
+                <div class="col-md-6 col-lg-2">
+                    <h5 class="footer-heading" data-i18n="footer_staff">CBNV & CỰU SV</h5>
+                    <ul class="footer-links-list">
+                        <li><a href="https://eoffice.hub.edu.vn/" target="_blank" class="footer-link" data-i18n="footer_eoffice">Hệ thống E-Office</a></li>
+                        <li><a href="https://hrm.hub.edu.vn/" target="_blank" class="footer-link" data-i18n="footer_hrm">Hệ thống HRM</a></li>
+                        <li><a href="https://alumni.hub.edu.vn/" target="_blank" class="footer-link" data-i18n="footer_alumni">HUB Alumni</a></li>
+                    </ul>
+                </div>
+
+                <!-- Connect Socials -->
+                <div class="col-md-6 col-lg-3">
+                    <h5 class="footer-heading" data-i18n="footer_connect">KẾT NỐI</h5>
+                    <div class="footer-social-icons">
+                        <a href="https://facebook.com/dhnh.hub" target="_blank" class="footer-social-btn"><i class="fa-brands fa-facebook-f"></i></a>
+                        <a href="https://youtube.com/" target="_blank" class="footer-social-btn"><i class="fa-brands fa-youtube"></i></a>
+                        <a href="https://linkedin.com/" target="_blank" class="footer-social-btn"><i class="fa-brands fa-linkedin-in"></i></a>
+                    </div>
+                    <div class="mt-4">
+                        <span class="small footer-subtext">Designed for Sustainability © 2026 HUB</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Bottom credit -->
+            <div class="footer-bottom">
+                <p class="mb-0">Designed by ©vanhtc@hub.edu.vn | Redesigned Premium Edition 2026</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- STRATEGY DOCUMENT MODAL (OFFLINE READER FOR QD 709) -->
+    <div class="evidence-modal-backdrop" id="qd709Modal">
+        <div class="glass-card evidence-modal-window animate-in" style="max-width: 900px; height: 85vh;">
+            <!-- Modal Header -->
+            <div class="evidence-modal-header" style="background: rgba(0, 0, 0, 0.03);">
+                <div class="d-flex align-items-center gap-3">
+                    <div class="evidence-icon-wrapper" style="width: 45px; height: 45px; border-radius: 50%; background: rgba(155, 27, 34, 0.1); border: 1.5px solid rgba(155, 27, 34, 0.3); color: #9b1b22; display: flex; align-items: center; justify-content: center; font-size: 1.2rem;">
+                        <i class="bi bi-shield-check"></i>
+                    </div>
+                    <div>
+                        <h4 class="mb-0 fs-5" id="modal-qd709-title" style="font-weight: 800; color: #17376e;">VĂN BẢN CHIẾN LƯỢC CHÍNH THỨC</h4>
+                        <span class="small text-success fw-bold d-inline-flex align-items-center gap-1" style="font-size: 0.68rem; text-transform: uppercase; letter-spacing: 0.05em;">
+                            <i class="bi bi-check-circle-fill"></i> <span data-i18n="doc_verified">Xác thực bởi Hội đồng Trường HUB</span>
+                        </span>
+                    </div>
+                </div>
+                <div class="d-flex align-items-center gap-2">
+                    <button class="nav-action-btn bg-transparent border-0" id="printQd709Modal" title="In hoặc Tải PDF" style="color: #17376e; font-size: 1.25rem; transition: transform 0.2s;" onmouseover="this.style.transform='scale(1.15)';" onmouseout="this.style.transform='scale(1)';">
+                        <i class="bi bi-printer"></i>
+                    </button>
+                    <button class="nav-action-btn bg-transparent border-0" id="closeQd709Modal" title="Đóng" style="color: #17376e; font-size: 1.25rem; transition: transform 0.2s;" onmouseover="this.style.transform='scale(1.15)';" onmouseout="this.style.transform='scale(1)';">
+                        <i class="bi bi-x-lg"></i>
+                    </button>
+                </div>
+            </div>
+            
+            <!-- Modal Body -->
+            <div class="evidence-modal-body" style="height: calc(100% - 70px);">
+                <!-- Main Document Viewport -->
+                <div class="evidence-modal-viewport" style="background: #e2e8f0; width: 100%; display: flex; justify-content: center; align-items: flex-start; padding: 2rem;">
+                    <div class="document-paper" id="qd709-paper-content" style="box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15); width: 100%;">
+                        <!-- Simulated printed A4 paper goes here -->
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- CORE DEPENDENCIES (CDNs) -->
+    <!-- Bootstrap JS Bundle -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- PROJECT FRONT-END SCRIPTS -->
+    <script src="js/about.js?v=10"></script>
+</body>
+
+</html>
